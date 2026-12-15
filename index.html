@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مِراث دنيا — دليل علم الفرائض والمواريث</title>
+<meta name="description" content="دليل عربي مبسّط لعلم الفرائض: أصحاب الفروض، الجد مع الإخوة، العول والرد والحجب، و٦٢ مسألة محلولة خطوة بخطوة بالحركة، من مصادر معتمدة.">
+<meta name="theme-color" content="#0d4234">
+<style>@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+
+:root{
+  --cream:#f8f5ec; --paper:#fffdf8; --ink:#17251f; --muted:#5d6b62;
+  --green:#0d4234; --green2:#15654e; --green3:#0a3327;
+  --gold:#b58a3c; --gold-l:#e8d7ac; --line:#e3dcc9; --rose:#8c4a3f;
+  --shadow:0 10px 30px rgba(13,66,52,.07);
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; overflow-x:hidden}
+body{overflow-x:hidden}
+body{
+  margin:0; background:var(--cream); color:var(--ink);
+  font-family:'IBM Plex Sans Arabic',system-ui,'Segoe UI',Tahoma,sans-serif;
+  font-size:16.5px; line-height:1.95; -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,.amiri{font-family:'Amiri',serif; font-weight:700; line-height:1.5}
+a{color:var(--green2); text-decoration:none; border-bottom:1px dotted var(--gold)}
+a:hover{color:var(--gold)}
+p{margin:.7em 0}
+img{max-width:100%}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky; top:0; z-index:50; background:rgba(13,66,52,.97);
+  color:#f3ecd8; border-bottom:1px solid rgba(232,215,172,.25);
+  backdrop-filter:blur(8px);
+}
+.topbar .row{max-width:1180px; margin:auto; display:flex; align-items:center; gap:12px; padding:10px 16px}
+.brand{font-family:'Amiri',serif; font-size:24px; color:#f3ecd8; border:0; display:flex; align-items:center; gap:8px}
+.brand b{font-weight:700}
+.brand small{font-family:'IBM Plex Sans Arabic'; font-size:11px; color:var(--gold-l); letter-spacing:.5px; display:block; line-height:1.2}
+.menu-btn{display:none; background:transparent; border:1px solid rgba(232,215,172,.4); color:#f3ecd8; border-radius:10px; font-size:18px; padding:4px 10px; cursor:pointer}
+.searchwrap{position:relative; margin-inline-start:auto; flex:1; max-width:340px}
+#q{width:100%; padding:9px 14px; border-radius:999px; border:1px solid rgba(232,215,172,.35);
+   background:rgba(255,255,255,.08); color:#fff; font-family:inherit; font-size:14px}
+#q::placeholder{color:rgba(243,236,216,.6)}
+#q:focus{outline:2px solid var(--gold); background:rgba(255,255,255,.14)}
+#results{position:absolute; top:46px; inset-inline:0; background:var(--paper); border:1px solid var(--line);
+  border-radius:14px; box-shadow:var(--shadow); max-height:60vh; overflow:auto; display:none; z-index:60}
+#results.on{display:block}
+#results a{display:block; padding:9px 14px; border:0; border-bottom:1px solid var(--line); color:var(--ink); font-size:14px}
+#results a:hover{background:#f3efe1}
+#results .rt{font-size:11px; color:var(--gold); display:block}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px; margin:0 auto; display:grid; grid-template-columns:270px 1fr; gap:34px; padding:0 16px}
+aside{position:sticky; top:70px; align-self:start; max-height:calc(100vh - 90px); overflow:auto; padding:22px 0 40px}
+aside h4{font-family:'IBM Plex Sans Arabic'; font-size:12px; letter-spacing:1px; color:var(--gold); margin:18px 0 8px; text-transform:uppercase}
+aside nav a{display:block; padding:7px 12px; border-radius:10px; color:var(--ink); border:0; font-size:14.5px}
+aside nav a:hover{background:#efeadd}
+aside nav a.active{background:var(--green); color:#f6efdc}
+aside nav a span.n{color:var(--gold); font-family:'Amiri'; margin-inline-end:6px}
+main{padding:26px 0 80px; min-width:0}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative; overflow:hidden; border-radius:26px; padding:38px 30px 34px;
+  background:radial-gradient(120% 120% at 100% 0%,#17705a 0%,#0d4234 45%,#082a20 100%);
+  color:#f5efdd; box-shadow:var(--shadow); border:1px solid rgba(232,215,172,.3);
+}
+.hero:before{
+  content:""; position:absolute; inset:0; opacity:.16;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23e8d7ac' stroke-width='1.2'%3E%3Cpath d='M60 6 74 32 104 32 89 60 104 88 74 88 60 114 46 88 16 88 31 60 16 32 46 32Z'/%3E%3Ccircle cx='60' cy='60' r='16'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:150px 150px;
+}
+.hero > *{position:relative}
+.hero .kicker{font-size:12.5px; letter-spacing:3px; color:var(--gold-l); margin:0 0 6px}
+.hero h1{font-size:clamp(34px,6vw,58px); margin:0 0 6px; line-height:1.25}
+.hero h1 em{font-style:normal; color:var(--gold-l)}
+.hero .sub{font-size:17px; color:#e9e2cd; max-width:60ch; margin:6px 0 20px}
+.hero .cta{display:flex; flex-wrap:wrap; gap:10px}
+.btn{display:inline-block; padding:10px 18px; border-radius:999px; border:1px solid var(--gold); cursor:pointer;
+  background:var(--gold); color:#231a06; font-family:inherit; font-size:14.5px; font-weight:600; transition:.2s}
+.btn:hover{transform:translateY(-1px); background:var(--gold-l)}
+.btn.ghost{background:transparent; color:var(--gold-l); border-color:rgba(232,215,172,.55)}
+.btn.ghost:hover{background:rgba(232,215,172,.14); color:#fff}
+.stats{display:flex; flex-wrap:wrap; gap:22px; margin-top:24px; padding-top:18px; border-top:1px solid rgba(232,215,172,.25)}
+.stats div{font-size:13px; color:#ddd6bf}
+.stats b{display:block; font-family:'Amiri'; font-size:26px; color:#fff}
+
+/* ---------- dedication ---------- */
+.dedication{
+  margin:22px 0 0; padding:20px 22px; border-radius:var(--r);
+  background:linear-gradient(180deg,#fffdf6,#f6f0df); border:1px dashed var(--gold);
+  position:relative;
+}
+.dedication .lbl{position:absolute; top:-12px; inset-inline-start:18px; background:var(--gold); color:#241a05;
+  font-size:12px; padding:2px 12px; border-radius:999px; font-weight:600}
+.dedication p{margin:6px 0 0; font-family:'Amiri'; font-size:20px; color:#5c4a22}
+.dedication .ph{color:#9a8a63; font-size:14px; font-family:'IBM Plex Sans Arabic'}
+
+/* ---------- chapters ---------- */
+.chapter{background:var(--paper); border:1px solid var(--line); border-radius:24px; padding:30px 26px 26px;
+  margin:26px 0; box-shadow:var(--shadow); scroll-margin-top:80px}
+.chapter > .num{display:inline-flex; align-items:center; gap:10px; font-family:'Amiri'; color:var(--gold); font-size:15px}
+.chapter > .num b{display:inline-grid; place-items:center; width:34px; height:34px; border-radius:50%;
+  border:1px solid var(--gold); color:var(--gold); font-size:17px}
+.chapter h2{font-size:clamp(25px,4vw,34px); margin:8px 0 4px}
+.chapter .lead{color:var(--muted); font-size:16.5px; margin:0 0 18px; padding-inline-start:14px; border-inline-start:3px solid var(--gold-l)}
+.chapter h3{font-size:22px; margin:26px 0 6px; color:var(--green)}
+.chapter ul{margin:8px 0; padding-inline-start:22px}
+.chapter li{margin:6px 0}
+.chapter li::marker{color:var(--gold)}
+
+.quote{margin:16px 0; padding:16px 20px; border-radius:16px; background:#f2efe1;
+  border-inline-start:4px solid var(--green2); font-family:'Amiri'; font-size:21px; line-height:2}
+.quote .cap{display:block; font-family:'IBM Plex Sans Arabic'; font-size:12.5px; color:var(--gold); margin-top:6px}
+
+.note{margin:18px 0; padding:14px 16px; border-radius:14px; background:#fbf6e7; border:1px solid var(--gold-l); font-size:15.5px}
+.note:before{content:"ملاحظة"; display:block; font-size:11.5px; letter-spacing:1px; color:var(--gold); font-weight:700; margin-bottom:2px}
+
+.tblwrap{overflow:auto; margin:16px 0; border:1px solid var(--line); border-radius:16px}
+table{border-collapse:collapse; width:100%; font-size:15px; background:var(--paper); min-width:420px}
+th,td{padding:11px 14px; text-align:start; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:#f0ecdd; color:var(--green3); font-weight:600; font-size:14px}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#faf7ec}
+td b{color:var(--green2)}
+
+.cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0}
+.hcard{background:linear-gradient(180deg,#fffdf7,#f7f3e6); border:1px solid var(--line); border-radius:16px; padding:14px 16px}
+.hcard h4{margin:0 0 4px; font-size:20px; color:var(--green)}
+.hcard .f{display:inline-block; font-size:12.5px; background:var(--green); color:#f4eeda; padding:2px 10px; border-radius:999px; margin-bottom:6px}
+.hcard p{margin:0; font-size:14.5px; color:#3b4a42}
+.hcard .s{display:block; margin-top:8px; font-size:12px; color:var(--gold)}
+
+.srcs{margin:22px 0 0; padding-top:14px; border-top:1px dashed var(--line); font-size:13px; color:var(--muted)}
+.srcs b{color:var(--green); font-size:12.5px; letter-spacing:.5px}
+.srcs ul{margin:6px 0 0; padding-inline-start:18px}
+.srcs li{margin:3px 0}
+
+/* ---------- problem ---------- */
+.prob{background:linear-gradient(180deg,#fffdf8,#fbf8ee); border:1px solid var(--line); border-radius:20px;
+  padding:18px; margin:20px 0; box-shadow:0 4px 16px rgba(13,66,52,.05); scroll-margin-top:80px}
+.prob-head{display:flex; align-items:flex-start; gap:12px; flex-wrap:wrap}
+.prob-num{display:grid; place-items:center; min-width:38px; height:38px; border-radius:12px;
+  background:var(--green); color:#f4eeda; font-family:'Amiri'; font-size:18px}
+.prob h4{margin:0; font-size:20px; flex:1; min-width:180px}
+.tag{font-size:11.5px; background:#efe8d4; color:#7a5f24; border-radius:999px; padding:2px 10px; align-self:center}
+.prob-intro{margin:10px 0 14px; font-size:15.5px; color:#2c3a33}
+.stage{position:relative; background:linear-gradient(180deg,#f4f1e4,#fdfbf3); border:1px dashed var(--gold-l);
+  border-radius:16px; padding:16px; min-height:120px; transition:min-height .3s}
+.deceased{width:150px; margin:0 auto 4px; text-align:center; background:linear-gradient(180deg,#0f4a3a,#0a3327);
+  color:#f5efdd; border-radius:14px; padding:8px 10px; font-family:'Amiri'; font-size:17px; box-shadow:0 6px 14px rgba(10,51,39,.2)}
+.deceased small{display:block; font-family:'IBM Plex Sans Arabic'; font-size:10.5px; color:var(--gold-l); letter-spacing:1px}
+.heirs{display:grid; grid-template-columns:repeat(auto-fit,minmax(126px,1fr)); gap:10px; margin-top:12px}
+.hchip{position:relative; background:#fff; border:1px solid var(--line); border-radius:14px; padding:10px 8px 8px;
+  text-align:center; opacity:0; transform:translateY(12px) scale(.94); transition:opacity .45s ease,transform .45s cubic-bezier(.2,.8,.2,1)}
+.hchip.in{opacity:1; transform:none}
+.hchip .nm{font-size:14px; font-weight:600; color:var(--green3)}
+.hchip .cnt{font-size:11px; color:var(--muted)}
+.hchip .bdg{display:inline-block; margin-top:5px; font-size:12.5px; font-weight:600; color:#5b4313;
+  background:#f6eccd; border:1px solid var(--gold-l); border-radius:999px; padding:1px 9px; opacity:0; transform:scale(.8); transition:.35s}
+.hchip .bdg.on{opacity:1; transform:none}
+.hchip .bar{height:6px; background:#eee7d5; border-radius:6px; margin-top:8px; overflow:hidden}
+.hchip .bar i{display:block; height:100%; width:0; border-radius:6px;
+  background:linear-gradient(90deg,var(--gold),var(--green2)); transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.hchip .amt{font-size:11.5px; color:var(--muted); margin-top:4px; min-height:17px}
+.hchip.zero{opacity:.55}
+.stage-sum{margin-top:14px; text-align:center; font-size:14.5px; min-height:26px}
+.stage-sum .pill{display:inline-block; background:var(--green); color:#f4eeda; border-radius:999px; padding:3px 14px; margin:3px 4px; font-size:13px}
+.stage-sum .pill.gold{background:var(--gold); color:#241a05}
+.stage-sum .pill.ghost{background:transparent; border:1px solid var(--green); color:var(--green)}
+.controls{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:12px}
+.controls .btn{padding:7px 14px; font-size:13.5px}
+.controls .step-ind{font-size:12.5px; color:var(--muted); margin-inline-start:auto}
+.prob-why{margin:14px 0 0; font-size:15px; background:#f3f0e2; border-radius:14px; padding:12px 14px; border-inline-start:3px solid var(--gold)}
+.prob-why b{color:var(--green)}
+.prob-src{margin:10px 0 0; font-size:12px; color:var(--muted)}
+.prob-src a{margin-inline-end:10px; display:inline-block}
+details.more{margin-top:10px}
+details.more summary{cursor:pointer; font-size:13.5px; color:var(--green2)}
+details.more table{margin-top:8px}
+
+/* ---------- calculator ---------- */
+.calc{background:var(--paper); border:1px solid var(--line); border-radius:24px; padding:26px; box-shadow:var(--shadow); scroll-margin-top:80px}
+.calc-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:16px 0}
+.field{background:#f7f3e7; border:1px solid var(--line); border-radius:12px; padding:8px 10px; display:flex; align-items:center; gap:8px}
+.field label{font-size:13.5px; flex:1}
+.field input{width:56px; padding:6px; border-radius:8px; border:1px solid var(--line); background:#fff; font-family:inherit; font-size:14px; text-align:center}
+.calc-out{margin-top:16px}
+.calc-note{font-size:13px; color:var(--muted)}
+.warn{background:#fdf0ec; border:1px solid #e9c3b6; color:#7d3327; border-radius:12px; padding:10px 14px; font-size:14px}
+
+footer{background:var(--green3); color:#cfc9b4; padding:34px 16px 46px; margin-top:40px; font-size:13.5px}
+footer .row{max-width:1180px; margin:auto; display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+footer h4{color:var(--gold-l); margin:0 0 6px; font-size:16px}
+footer a{color:#e7e0c9; border-bottom:1px dotted rgba(232,215,172,.4)}
+
+.disclaim{margin:26px 0; padding:20px 22px; border-radius:20px; background:#fdf6e9; border:1px solid var(--gold); font-size:15px}
+.disclaim h3{margin:0 0 8px; color:var(--rose)}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .wrap{grid-template-columns:1fr; gap:0}
+  aside{position:fixed; inset:0 auto 0 0; width:82%; max-width:330px; background:var(--paper); z-index:80;
+    padding:20px 16px; transform:translateX(-105%); transition:transform .3s ease; box-shadow:0 0 40px rgba(0,0,0,.2); overflow:auto}
+  html[dir=rtl] aside{inset:0 0 0 auto; transform:translateX(105%)}
+  aside.open{transform:none !important}
+  .menu-btn{display:inline-block}
+  .scrim{position:fixed; inset:0; background:rgba(10,30,24,.45); z-index:70; display:none}
+  .scrim.on{display:block}
+  main{padding-top:14px}
+  .chapter{padding:22px 16px; border-radius:20px}
+  .hero{padding:28px 18px}
+  .searchwrap{max-width:none}
+}
+@media(max-width:520px){
+  body{font-size:16px}
+  .heirs{grid-template-columns:repeat(2,1fr)}
+  .deceased{width:130px}
+}
+@media print{
+  .topbar,aside,.controls,footer .row, .hero .cta{display:none !important}
+  body{background:#fff}
+  .chapter,.prob{box-shadow:none; break-inside:avoid}
+}
+</style>
+</head>
+<body id="top">
+<header class="topbar">
+  <div class="row">
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
+    <a class="brand" href="#top"><span>مِراث<small>دليل دنيا في الفرائض</small></span></a>
+    <div class="searchwrap">
+      <input id="q" type="search" placeholder="دوّري على باب أو مسألة…" aria-label="بحث">
+      <div id="results"></div>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="wrap">
+  <aside id="sidebar">
+    <h4>الأبواب</h4>
+    <nav><a href="#bab1"><span class="n">١</span>ليه نتعلّم الفرائض؟</a><a href="#bab2"><span class="n">٢</span>أسباب الإرث وموانعه</a><a href="#bab3"><span class="n">٣</span>أصحاب الفروض والأنصبة</a><a href="#bab4"><span class="n">٤</span>العصبة: مين ياخد الباقي؟</a><a href="#bab5"><span class="n">٥</span>الحجب: مين يسقط مين؟</a><a href="#bab6"><span class="n">٦</span>حالات الزوج والزوجة</a><a href="#bab7"><span class="n">٧</span>حالات الأب والأم والجدات</a><a href="#bab8"><span class="n">٨</span>البنات وبنات الابن</a><a href="#bab9"><span class="n">٩</span>الإخوة والأخوات</a><a href="#bab10"><span class="n">١٠</span>الجد مع الإخوة</a><a href="#bab11"><span class="n">١١</span>العول: لما الأنصبة تزيد على التركة</a><a href="#bab12"><span class="n">١٢</span>الرد: لما المال يفضل عن الأنصبة</a><a href="#bab13"><span class="n">١٣</span>من الورقة للواقع: خطوات وقانون</a></nav>
+    <h4>أقسام</h4>
+    <nav>
+      <a href="#library"><span class="n">٦٢</span>مكتبة المسائل</a>
+      <a href="#calc"><span class="n">∑</span>حاسبة الميراث</a>
+      <a href="#sources"><span class="n">§</span>المصادر</a>
+    </nav>
+  </aside>
+  <main>
+    <section class="hero" id="hero">
+      <p class="kicker">علم الفرائض · مذهب الجمهور</p>
+      <h1>مِراث <em>دنيا</em></h1>
+      <p class="sub">يا دنيا، ده موقع اتعمل مخصوص ليكِ: مش كتاب مدرسي، ولا صفحة ملخّصة. كل باب فيه بيشرح الحكم بأدلته، وكل مسألة بتتحل قدامك بالحركة خطوة خطوة — من أصل المسألة لحد المبلغ اللي بيوصل لكل وارث.</p>
+      <div class="cta">
+        <a class="btn" href="#bab1">ابدئي من أول باب</a>
+        <a class="btn ghost" href="#library">مكتبة المسائل</a>
+        <a class="btn ghost" href="#calc">حاسبة الميراث</a>
+      </div>
+      <div class="stats">
+        <div><b>١٣</b> بابًا مشروحًا</div>
+        <div><b>٦٢</b> مسألة محلولة</div>
+        <div><b>٢٣</b> مصدرًا موثّقًا</div>
+        <div><b>٤</b> مذاهب مذكورة في الخلاف</div>
+      </div>
+    </section>
+
+    <div class="dedication">
+      <span class="lbl">إهداء</span>
+      <p class="ded-line">الى دنيتي وحبيبت عمري وعمري</p>
+    </div>
+
+    <div class="disclaim">
+      <h3>قبل ما تبدأي</h3>
+      <p>الموقع تعليمي: بيشرح قواعد الفرائض على مذهب الجمهور، ويذكر الخلاف بين المذاهب في مواضعه، وكل باب وكل مسألة تحته مصدر مكتوب. لكن الفتوى في التركة الحقيقية للمفتي، والحكم للمحكمة المختصة، والقانون المصري رقم ٧٧ لسنة ١٩٤٣ هو مرجع التطبيق العملي.</p>
+    </div>
+
+    
+<section class="chapter" id="bab1">
+  <div class="num"><b>١</b> الباب ١</div>
+  <h2>ليه نتعلّم الفرائض؟</h2>
+  <p class="lead">قبل أي جدول أو مسألة، لازم نعرف إن ده مش حساب عادي؛ ده نص قرآني بنقسّم بيه حق ناس حقيقيين.</p>
+  <p>علم الفرائض هو العلم بقواعد تقسيم تركة الميت على مستحقيها من الورثة، ومعرفة من يرث ومن يُحجب، ومقدار كل نصيب. وسُمّي فرائض لأن الأنصبة فيه «فُرِضت» أي قُدِّرت بالنص، لا بالرأي.</p><p>ورسول الله ﷺ جعل هذا العلم من أول ما يُتعلَّم، وأمر بإلحاق كل صاحب فرض بفرضه، ثم رد الباقي على أقرب العصبة. والحديث في صحيح مسلم بلفظ: «أَلْحِقُوا الفَرَائِضَ بِأَهْلِهَا، فَمَا بَقِيَ فَهُوَ لِأَوْلَى رَجُلٍ ذَكَرٍ».</p><div class="quote">﴿يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ ۖ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنثَيَيْنِ﴾<span class="cap">سورة النساء: ١١</span></div><div class="quote">﴿۞ وَلَكُمْ نِصْفُ مَا تَرَكَ أَزْوَاجُكُمْ إِن لَّمْ يَكُن لَّهُنَّ وَلَدٌ﴾<span class="cap">سورة النساء: ١٢</span></div><div class="quote">﴿يَسْتَفْتُونَكَ قُلِ اللَّهُ يُفْتِيكُمْ فِي الْكَلَالَةِ﴾<span class="cap">سورة النساء: ١٧٦</span></div><h3>التركة مش للورثة بس: فيه حقوق قبلها</h3><p>قبل ما يُقسَّم أي مليم على الورثة، تُخرج من التركة حقوق مقدَّمة، وبنص القرآن: ﴿مِن بَعْدِ وَصِيَّةٍ يُوصَىٰ بِهَا أَوْ دَيْنٍ﴾. وترتيبها عند الفقهاء: مؤن تجهيز الميت ودفنه، ثم ديونه، ثم وصيته في حدود الثلث فأقل لغير وارث، ثم يقسَّم الباقي على الورثة.</p><ul><li>مؤن التجهيز والدفن.</li><li>الديون التي على الميت.</li><li>الوصية: في حدود الثلث، ولا وصية لوارث إلا بإجازة الورثة.</li><li>الباقي: يقسَّم على الورثة بالفرائض.</li></ul><div class="note">الوصية للوارث لا تنفذ إلا إذا أجازها بقية الورثة، والزيادة على الثلث كذلك، لأن حق الورثة تعلّق بالتركة.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/article/11142/%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D8%A9" target="_blank" rel="noopener">إسلام ويب — مقال: الحقوق المتعلقة بالتركة</a></li></ul></div></div><h3>حاجة مهمة: الموقع ده تعليمي</h3><p>كل اللي هنا شرح لقواعد الفرائض وأمثلة حسابية عليها، من مصادر معتمدة ومذكورة تحت كل باب. لكن التركة الحقيقية فيها تفاصيل ما بتظهرش في الأمثلة: وارث مش معروف، أو وصية، أو دين، أو حمل في بطن، أو اختلاف في التطبيق. عشان كده الفتوى النهائية للمفتي، والحكم للمحكمة المختصة.</p>
+</section>
+<section class="chapter" id="bab2">
+  <div class="num"><b>٢</b> الباب ٢</div>
+  <h2>أسباب الإرث وموانعه</h2>
+  <p class="lead">إزاي شخص يبقى وارث؟ وإيه اللي يمنعه من الإرث خالص؟</p>
+  <p>للإرث أسباب بها يثبت الحق، وموانع بها يسقط. الأسباب: النسب (القرابة بالدم)، والنكاح (الزوجية القائمة وقت الموت)، والولاء (عتق). وأما الموانع التي تمنع التوارث بين شخصين فهي ثلاثة: اختلاف الدين، والقتل، والرق.</p><h3>١) اختلاف الدين</h3><p>إذا كان الميت على دين والوارث على دين آخر فلا توارث بينهما؛ لقول النبي ﷺ: «لا يَرِثُ المُسْلِمُ الكَافِرَ، ولا يَرِثُ الكَافِرُ المُسْلِمَ»، ولحديث: «لا يَتَوَارَثُ أَهْلُ مِلَّتَيْنِ شَتَّى».</p><h3>٢) القتل</h3><p>القاتل لا يرث مقتوله؛ لحديث: «لَيْسَ لِلْقَاتِلِ شَيْءٌ»، والعلماء متفقون في الجملة على أن القتل مانع، وإن اختلفوا في بعض صوره (كقتل الخطأ).</p><h3>٣) الرق</h3><p>الرقيق لا يرث ولا يُورَث، لأن ماله لسيده؛ وقد قال تعالى: ﴿ضَرَبَ اللَّهُ مَثَلًا عَبْدًا مَمْلُوكًا لَا يَقْدِرُ عَلَىٰ شَيْءٍ﴾. وفي أنواع الرقيق (المكاتب والمدبر وأم الولد) تفاصيل فقهية.</p><div class="note">فيه مانع رابع اختلف فيه الفقهاء: قتل الوارث لمورِّثه خطأً، ومسائل «اختلاف الدارين» في بعض المذاهب. الموقع بيشرح المتفق عليه، وكل مسألة فيها خلاف بنذكرها كخلاف.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><a href="https://www.islamweb.net/ar/article/151341/%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%A7%D9%84%D8%A5%D8%B1%D8%AB" target="_blank" rel="noopener">إسلام ويب — مقال: موانع الإرث</a></li></ul></div></div><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/article/151341/%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%A7%D9%84%D8%A5%D8%B1%D8%AB" target="_blank" rel="noopener">إسلام ويب — مقال: موانع الإرث</a></li></ul></div>
+</section>
+<section class="chapter" id="bab3">
+  <div class="num"><b>٣</b> الباب ٣</div>
+  <h2>أصحاب الفروض والأنصبة</h2>
+  <p class="lead">الفروض الستة اللي في القرآن: النصف، الربع، الثمن، الثلثان، الثلث، السدس. وكل واحد إمتى ياخدها.</p>
+  <p>أصحاب الفروض هم من لهم نصيب مقدَّر في القرآن أو السنة. والفروض المحدودة ستة، ومخارجها خمسة: النصف والربع والثمن والثلثان والثلث والسدس. والجدول ده صورة سريعة قبل التفصيل.</p><div class="tblwrap"><table><thead><tr><th>الفرض</th><th>مَن يأخذه</th></tr></thead><tbody><tr><td>النصف</td><td>الزوج إن لم يكن للميتة فرع وارث، والبنت الواحدة، وبنت الابن الواحدة، والأخت الشقيقة الواحدة، والأخت لأب الواحدة</td></tr><tr><td>الربع</td><td>الزوج مع وجود الفرع الوارث، والزوجة أو الزوجات إن لم يكن للميت فرع وارث</td></tr><tr><td>الثمن</td><td>الزوجة أو الزوجات مع وجود الفرع الوارث</td></tr><tr><td>الثلثان</td><td>جمع البنات (اثنتان فأكثر)، وجمع بنات الابن، وجمع الأخوات الشقيقات، وجمع الأخوات لأب</td></tr><tr><td>الثلث</td><td>الأم عند عدم الفرع الوارث وعدم عدد من الإخوة، وجمع ولد الأم</td></tr><tr><td>السدس</td><td>الأب، والأم، والجد، والجدة، وبنت الابن (تكملة)، والأخت لأب (تكملة)، وولد الأم الواحد</td></tr></tbody></table></div><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/fatwa/134026/%D8%A7%D9%84%D9%88%D8%B1%D8%AB%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%AF%D8%B3-%D9%88%D8%A7%D9%84%D8%AB%D9%84%D8%AB-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D9%88%D8%A7%D9%84%D8%AB%D9%85%D9%86" target="_blank" rel="noopener">إسلام ويب — فتوى: الورثة أصحاب السدس والثلث والنصف والثمن (رقم 134026)</a></li></ul></div><h3>باب باب: كل وارث وفرضه وشروطه</h3><div class="cards"><div class="hcard"><h4>الزوج</h4><span class="f">النصف أو الربع</span><p>له النصف إذا لم يكن لزوجته فرع وارث، والربع إن كان لها ولد أو ولد ابن وإن نزل.</p><span class="s">النساء ١٢</span></div><div class="hcard"><h4>الزوجة</h4><span class="f">الربع أو الثمن</span><p>لها الربع إن لم يكن للميت فرع وارث، والثمن إن كان له فرع. والزوجات يشتركن في الربع والثمن.</p><span class="s">النساء ١٢</span></div><div class="hcard"><h4>الأب</h4><span class="f">السدس، أو السدس والباقي، أو الباقي</span><p>السدس فقط مع الابن أو ابن الابن؛ والسدس فرضًا والباقي تعصيبًا مع البنت أو بنت الابن؛ والباقي تعصيبًا إن لم يكن فرع وارث.</p><span class="s">النساء ١١</span></div><div class="hcard"><h4>الأم</h4><span class="f">السدس أو الثلث</span><p>السدس مع الفرع الوارث أو مع اثنين من الإخوة فأكثر، والثلث فيما دون ذلك. وفي العمريتين تأخذ ثلث الباقي.</p><span class="s">النساء ١١</span></div><div class="hcard"><h4>الجد (أب الأب)</h4><span class="f">السدس أو التعصيب</span><p>لا يرث مع الأب. ومع الفرع المذكر: السدس. ومع الفرع المؤنث: السدس والباقي تعصيبًا. وبدون فرع: تعصيبًا.</p><span class="s">الكتاب + م.٢١</span></div><div class="hcard"><h4>الجدة</h4><span class="f">السدس</span><p>لها السدس إذا لم توجد الأم. والجدات يشتركن في السدس، وكل جدة تدلي بوارث لا ترث معه.</p><span class="s">فتوى ٨٠٠٤٦</span></div><div class="hcard"><h4>البنت</h4><span class="f">النصف أو الثلثان أو تعصيب</span><p>الواحدة النصف، والاثنتان فأكثر الثلثان، ومع الابن: للذكر مثل حظ الأنثيين.</p><span class="s">النساء ١١</span></div><div class="hcard"><h4>بنت الابن</h4><span class="f">النصف أو الثلثان أو السدس أو تعصيب</span><p>الواحدة النصف، والاثنتان الثلثان، ومع البنت الواحدة السدس تكملة الثلثين، ومع ابن الابن تعصيب.</p><span class="s">المبدع</span></div><div class="hcard"><h4>الأخت الشقيقة</h4><span class="f">النصف أو الثلثان أو تعصيب</span><p>الواحدة النصف، والاثنتان الثلثان، ومع الأخ الشقيق تعصيب، ومع البنت أو بنت الابن تعصيب مع الغير.</p><span class="s">النساء ١٧٦</span></div><div class="hcard"><h4>الأخت لأب</h4><span class="f">النصف أو الثلثان أو السدس أو تعصيب</span><p>كالأخت الشقيقة، لكنها تأخذ السدس تكملة الثلثين مع الشقيقة الواحدة، وتسقط مع الشقيقتين.</p><span class="s">فتوى ٢٨٦٤٣٨</span></div><div class="hcard"><h4>الأخ لأم والأخت لأم</h4><span class="f">السدس أو الثلث</span><p>الواحد السدس، والاثنان فأكثر الثلث، يشتركون فيه بالتساوي والذكر كالأنثى. ويُحجبون بالفرع الوارث وبالأب وبالجد.</p><span class="s">النساء ١٢</span></div></div><div class="note">الجد هنا هو الجد الصحيح: أب الأب وإن علا. أما الجد الفاسد — كأب الأم — فليس من أصحاب الفروض، وهو من ذوي الأرحام.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span></li></ul></div></div>
+</section>
+<section class="chapter" id="bab4">
+  <div class="num"><b>٤</b> الباب ٤</div>
+  <h2>العصبة: مين ياخد الباقي؟</h2>
+  <p class="lead">بعد ما أصحاب الفروض ياخدوا فرضهم، الباقي بيروح لمين؟ هنا بييجي دور العصبة.</p>
+  <p>العصبة: كل ذكر يدلي إلى الميت بغير واسطة، أو بتوسط محض من الذكور. وهم يأخذون الباقي بعد أصحاب الفروض، ويأخذ المنفرد منهم جميع المال إن لم يكن معه صاحب فرض.</p><h3>أنواع التعصيب ثلاثة</h3><ul><li>عصبة بنفسه: كالابن وابن الابن والأب والجد والإخوة والأعمام.</li><li>عصبة بغيره: الأنثى تُعصَّب بذكر في درجتها، كالبنت مع الابن، والأخت مع الأخ، للذكر مثل حظ الأنثيين.</li><li>عصبة مع غيره: الأخت الشقيقة أو لأب مع البنت أو بنت الابن، فتأخذ الباقي بعد الفروض.</li></ul><h3>ترتيب العصبات</h3><p>الأقرب يسقط الأبعد، والجهة المقدَّمة تُقدَّم على غيرها وإن كان صاحبها أبعد. والترتيب: الأبناء، ثم أبناؤهم وإن سفلوا، ثم الأب، ثم الجد والإخوة، ثم بنو الإخوة، ثم الأعمام، ثم بنو الأعمام، ثم أعمام الأب وبنوهم، ثم أعمام الجد وبنوهم، إلى حيث ينتهون. فإن لم يوجد أحد من عصبات النسب فالمعتِق ثم عصباته، ثم بيت المال.</p><div class="note">قاعدة عملية: ابن الابن وإن سفل يُقدَّم على الأب، وابن الأخ وإن سفل يُقدَّم على العم، لأن العبرة بتقديم الجهة لا بالقرب.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><a href="https://www.islamweb.net/ar/library/content/95/1166/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D8%A7%D8%AA-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثاني في بيان العصبات وترتيبهم</a></li></ul></div></div><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/library/content/95/1166/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D8%A7%D8%AA-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثاني في بيان العصبات وترتيبهم</a><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a></li></ul></div>
+</section>
+<section class="chapter" id="bab5">
+  <div class="num"><b>٥</b> الباب ٥</div>
+  <h2>الحجب: مين يسقط مين؟</h2>
+  <p class="lead">فيه وارث ييجي ويمنع وارث تاني من الإرث خالص، وفيه وارث ينقص نصيب غيره. ده الحجب.</p>
+  <p>الحجب لغة المنع. وهو نوعان: حجب نقصان (ينقل الوارث من فرض أعلى إلى أقل، كالزوج من النصف إلى الربع لوجود الفرع)، وحجب حرمان (يسقط الوارث بالكلية).</p><h3>أشهر قواعد الحجب بالشخص</h3><div class="tblwrap"><table><thead><tr><th>الوارث</th><th>يُحجب بـ</th></tr></thead><tbody><tr><td>الجد (أب الأب)</td><td>الأب، وبالجد الأقرب منه</td></tr><tr><td>الجدة</td><td>الأم، وأم الأب تُحجب بالأب أيضًا</td></tr><tr><td>ابن الابن وبنت الابن</td><td>الابن</td></tr><tr><td>بنت الابن</td><td>بنتين صُلبيتين إذا لم يكن معها ابن ابن</td></tr><tr><td>الأخ الشقيق والأخت الشقيقة</td><td>الابن وابن الابن والأب</td></tr><tr><td>الأخ لأب والأخت لأب</td><td>الابن وابن الابن والأب والأخ الشقيق</td></tr><tr><td>الأخت لأب</td><td>الأختان الشقيقتان (استغراق الثلثين)</td></tr><tr><td>الأخ لأم والأخت لأم</td><td>الفرع الوارث (ولد أو بنت أو أولاد الابن) والأب والجد</td></tr><tr><td>الأخ لأب</td><td>الأخ الشقيق</td></tr></tbody></table></div><p>وفي الحجب تفصيلات كثيرة: فكل جد أبعد يسقط بالأقرب، وكل ابن أبعد يسقط بالأقرب، والحجب يكون بالشخص لا بالمحجوب في المذهب الحنبلي في مسائل مخصوصة، وفيه خلاف بين المذاهب في مواضع.</p>
+<article class="prob" id="p24" data-anim="p24">
+  <div class="prob-head">
+    <span class="prob-num">٢٤</span>
+    <h4>ابن وجد</h4>
+    <span class="tag">الحجب</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن ابن وجد (أب الأب).</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الابن عصبة أقرب من الجد، فيأخذ المال كله، ولا شيء للجد. والجد لا يرث مع الأب أصلًا، ومع الابن لا يبقى له شيء.</p>
+  <p class="calc-note" style="margin:8px 0 0"><b>محجوب:</b> الجد (أبو الأب) (لا شيء له)</p>
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a></p>
+</article>
+<article class="prob" id="p25" data-anim="p25">
+  <div class="prob-head">
+    <span class="prob-num">٢٥</span>
+    <h4>ابن ابن وأخ شقيق</h4>
+    <span class="tag">الحجب</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن ابن ابن وأخ شقيق.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> ابن الابن فرع وارث، فيحجب الأخ الشقيق حجب حرمان.</p>
+  <p class="calc-note" style="margin:8px 0 0"><b>محجوب:</b> الأخ الشقيق (محجوب بابن الابن)</p>
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a></p>
+</article>
+<article class="prob" id="p26" data-anim="p26">
+  <div class="prob-head">
+    <span class="prob-num">٢٦</span>
+    <h4>أب وجدة من جهة الأب</h4>
+    <span class="tag">الحجب</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أب وجدته أم أبيه.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الجدة المدلية بوارث لا ترث معه؛ فأم الأب محجوبة بالأب.</p>
+  <p class="calc-note" style="margin:8px 0 0"><b>محجوب:</b> الجدة (أم الأب) (محجوبة بالأب)</p>
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a><a href="https://www.islamweb.net/ar/fatwa/80046/%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%AB" target="_blank" rel="noopener">إسلام ويب — فتوى: نصيب الجدة في الميراث (رقم 80046)</a></p>
+</article>
+<article class="prob" id="p27" data-anim="p27">
+  <div class="prob-head">
+    <span class="prob-num">٢٧</span>
+    <h4>أم وجدة من جهة الأم</h4>
+    <span class="tag">الحجب</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أم وجدته أم أمه.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> كل جدة تسقط بالأم، لأن الأم أولى بالولادة المباشرة.</p>
+  <p class="calc-note" style="margin:8px 0 0"><b>محجوب:</b> الجدة (أم الأم) (محجوبة بالأم)</p>
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a><a href="https://www.islamweb.net/ar/fatwa/80046/%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%AB" target="_blank" rel="noopener">إسلام ويب — فتوى: نصيب الجدة في الميراث (رقم 80046)</a></p>
+</article><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a><a href="https://www.islamweb.net/ar/fatwa/80046/%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%AB" target="_blank" rel="noopener">إسلام ويب — فتوى: نصيب الجدة في الميراث (رقم 80046)</a></li></ul></div>
+</section>
+<section class="chapter" id="bab6">
+  <div class="num"><b>٦</b> الباب ٦</div>
+  <h2>حالات الزوج والزوجة</h2>
+  <p class="lead">أبسط باب في الفرائض وأكتره تكرارًا في الواقع: نصيب الزوج ونصيب الزوجة، وبيتغير بإيه.</p>
+  <p>الزوج والزوجة هما الوحيدان اللذان يرثان بالسبب لا بالنسب. ونصيب كل منهما يتغير بحسب وجود الفرع الوارث من عدمه.</p><div class="tblwrap"><table><thead><tr><th>الوارث</th><th>النصيب</th><th>الشرط</th></tr></thead><tbody><tr><td>الزوج</td><td>النصف</td><td>إذا لم يكن للميتة فرع وارث</td></tr><tr><td>الزوج</td><td>الربع</td><td>إذا كان لها فرع وارث (ولد أو ولد ابن وإن نزل)</td></tr><tr><td>الزوجة أو الزوجات</td><td>الربع</td><td>إذا لم يكن للميت فرع وارث</td></tr><tr><td>الزوجة أو الزوجات</td><td>الثمن</td><td>إذا كان له فرع وارث</td></tr></tbody></table></div><p>والفرع الوارث هنا هو الولد وولد الابن وإن نزل، ذكرًا كان أو أنثى، ومن الزوج الحالي أو من زوج سابق. أما ولد البنت فلا أثر له في هذا الباب. والزوجات — واحدة أو اثنتين أو ثلاث أو أربع — يشتركن في الربع أو الثمن بالتساوي، بلا فرق بينهن.</p><h3>المسألتان العُمَريّتان (الغراوان)</h3><p>لو ماتت امرأة عن زوج وأم وأب، أو مات رجل عن زوجة وأم وأب: يأخذ الزوج أو الزوجة فرضه أولًا، ثم تأخذ الأم ثلث الباقي (لا ثلث التركة)، والباقي للأب تعصيبًا. وهذا مذهب جمهور العلماء ومنهم الأئمة الأربعة، وخالف ابن عباس والظاهرية فقالوا: للأم ثلث جميع المال.</p><div class="note">سميت «عُمَرية» لأن عمر بن الخطاب رضي الله عنه قضى فيها بذلك، و«غرّاء» لوضوحها. وهي من أشهر المسائل اللي بيتغيّر فيها نصيب الأم.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><a href="https://www.islamweb.net/ar/fatwa/15603/%D9%85%D8%B3%D8%A3%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D9%84-%D9%87%D9%8A-%D8%A5%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%A3%D9%84%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A%D8%AA%D9%86" target="_blank" rel="noopener">إسلام ويب — فتوى: إحدى المسألتين العُمَريّتين (رقم 15603)</a></li></ul></div></div>
+<article class="prob" id="p01" data-anim="p01">
+  <div class="prob-head">
+    <span class="prob-num">١</span>
+    <h4>زوج وأخ شقيق</h4>
+    <span class="tag">الزوج والزوجة</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأخ شقيق، ولا ولد ولا والد.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوج له النصف لعدم الفرع الوارث، والأخ الشقيق عصبة يأخذ الباقي.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a></p>
+</article>
+<article class="prob" id="p02" data-anim="p02">
+  <div class="prob-head">
+    <span class="prob-num">٢</span>
+    <h4>زوجة وابن</h4>
+    <span class="tag">الزوج والزوجة</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن زوجة وابن.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوجة لها الثمن لوجود الفرع الوارث، والابن عصبة يأخذ الباقي.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://www.islamweb.net/ar/fatwa/134026/%D8%A7%D9%84%D9%88%D8%B1%D8%AB%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%AF%D8%B3-%D9%88%D8%A7%D9%84%D8%AB%D9%84%D8%AB-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D9%88%D8%A7%D9%84%D8%AB%D9%85%D9%86" target="_blank" rel="noopener">إسلام ويب — فتوى: الورثة أصحاب السدس والثلث والنصف والثمن (رقم 134026)</a></p>
+</article>
+<article class="prob" id="p03" data-anim="p03">
+  <div class="prob-head">
+    <span class="prob-num">٣</span>
+    <h4>أربع زوجات وابن وبنت</h4>
+    <span class="tag">الزوج والزوجة</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أربع زوجات وابن وبنت.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوجات يشتركن في الثمن، والباقي بين الابن والبنت للذكر مثل حظ الأنثيين.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a></p>
+</article>
+<article class="prob" id="p04" data-anim="p04">
+  <div class="prob-head">
+    <span class="prob-num">٤</span>
+    <h4>زوج وأم وأب — العُمَريّة الأولى</h4>
+    <span class="tag">الزوج والزوجة</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأم وأب.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوج النصف، والأم ثلث الباقي بعد فرض الزوج، والباقي للأب تعصيبًا. وهي إحدى المسألتين العُمَريّتين (الغراوين).</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/fatwa/15603/%D9%85%D8%B3%D8%A3%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D9%84-%D9%87%D9%8A-%D8%A5%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%A3%D9%84%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A%D8%AA%D9%86" target="_blank" rel="noopener">إسلام ويب — فتوى: إحدى المسألتين العُمَريّتين (رقم 15603)</a></p>
+</article>
+<article class="prob" id="p05" data-anim="p05">
+  <div class="prob-head">
+    <span class="prob-num">٥</span>
+    <h4>زوجة وأم وأب — العُمَريّة الثانية</h4>
+    <span class="tag">الزوج والزوجة</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن زوجة وأم وأب.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوجة الربع، والأم ثلث الباقي، والباقي للأب. وهي المسألة العُمَريّة الثانية.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/fatwa/15603/%D9%85%D8%B3%D8%A3%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D9%84-%D9%87%D9%8A-%D8%A5%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%A3%D9%84%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A%D8%AA%D9%86" target="_blank" rel="noopener">إسلام ويب — فتوى: إحدى المسألتين العُمَريّتين (رقم 15603)</a></p>
+</article>
+<article class="prob" id="p06" data-anim="p06">
+  <div class="prob-head">
+    <span class="prob-num">٦</span>
+    <h4>زوج وبنت</h4>
+    <span class="tag">الزوج والزوجة</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وبنت.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوج الربع لوجود الفرع الوارث، والبنت النصف، والباقي يُرد على البنت وحدها لأن الزوج لا يُرد عليه.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a></p>
+</article><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/fatwa/15603/%D9%85%D8%B3%D8%A3%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D9%84-%D9%87%D9%8A-%D8%A5%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%A3%D9%84%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A%D8%AA%D9%86" target="_blank" rel="noopener">إسلام ويب — فتوى: إحدى المسألتين العُمَريّتين (رقم 15603)</a></li></ul></div>
+</section>
+<section class="chapter" id="bab7">
+  <div class="num"><b>٧</b> الباب ٧</div>
+  <h2>حالات الأب والأم والجدات</h2>
+  <p class="lead">الأب والأم مش مجرد فروض ثابتة؛ نصيبهم بيتغيّر حسب مين موجود معاهم.</p>
+  <h3>الأب: ثلاث حالات</h3><ul><li>مع الابن أو ابن الابن: السدس فرضًا فقط، والباقي للابن.</li><li>مع البنت أو بنت الابن (بدون فرع مذكر): السدس فرضًا والباقي تعصيبًا.</li><li>بدون فرع وارث: الباقي كله تعصيبًا.</li></ul><p>والأب هو الوارث الذي يحجب الجد والإخوة والأخوات جميعًا، ويحجب الجدة من جهة الأب.</p><h3>الأم: ثلاث حالات</h3><ul><li>السدس: مع الفرع الوارث (ولد أو ولد ابن)، أو مع اثنين من الإخوة فأكثر.</li><li>الثلث: عند عدم الفرع الوارث وعدم عدد الإخوة.</li><li>ثلث الباقي: في المسألتين العُمَريّتين فقط (زوج أو زوجة + أب + أم).</li></ul><div class="note">في عدد الإخوة الذي يحجب الأم إلى السدس خلاف: هل العبرة بالإخوة غير المحجوبين (مذهب الحنابلة) أم بوجودهم ولو محجوبين (الجمهور)؟ الموقع بيعرض الحالة اللي ما فيهاش خلاف في الأمثلة.</div><h3>الجدة: السدس، بشرط</h3><p>للجدة السدس إذا لم توجد الأم، والجدات يشتركن فيه. وكل جدة تدلي بوارث لا ترث معه: فأم الأب تُحجب بالأب، وأم الأم تُحجب بالأم. والجد لا يحجب الجدة، فالجدة ترث مع الجد.</p>
+<article class="prob" id="p07" data-anim="p07">
+  <div class="prob-head">
+    <span class="prob-num">٧</span>
+    <h4>أب وبنت</h4>
+    <span class="tag">الأب والأم</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أب وبنت.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> البنت النصف فرضًا، والأب السدس فرضًا والباقي تعصيبًا. وهذا ما نصت عليه المادة ٢١ من قانون المواريث المصري في الجد مع البنت، والأب أولى.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span></p>
+</article>
+<article class="prob" id="p08" data-anim="p08">
+  <div class="prob-head">
+    <span class="prob-num">٨</span>
+    <h4>أب وابن</h4>
+    <span class="tag">الأب والأم</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أب وابن.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الأب السدس فرضًا لوجود الفرع الوارث المذكر، والابن الباقي تعصيبًا.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a></p>
+</article>
+<article class="prob" id="p09" data-anim="p09">
+  <div class="prob-head">
+    <span class="prob-num">٩</span>
+    <h4>زوج وأم وأخوان لأم</h4>
+    <span class="tag">الأب والأم</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأم وأخوين لأم.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوج النصف، وللأم السدس لوجود عدد من الإخوة، وللأخوين لأم الثلث يشتركان فيه بالتساوي، والذكر كالأنثى في ولد الأم.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/fatwa/134026/%D8%A7%D9%84%D9%88%D8%B1%D8%AB%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%AF%D8%B3-%D9%88%D8%A7%D9%84%D8%AB%D9%84%D8%AB-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D9%88%D8%A7%D9%84%D8%AB%D9%85%D9%86" target="_blank" rel="noopener">إسلام ويب — فتوى: الورثة أصحاب السدس والثلث والنصف والثمن (رقم 134026)</a><a href="https://quran.com/4/11" target="_blank" rel="noopener">القرآن الكريم — سورة النساء (الآيات ١١، ١٢، ١٧٦)</a></p>
+</article>
+<article class="prob" id="p10" data-anim="p10">
+  <div class="prob-head">
+    <span class="prob-num">١٠</span>
+    <h4>أم وجدة وابن</h4>
+    <span class="tag">الأب والأم</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أم وجدة (أم الأم) وابن.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الجدة محجوبة بالأم، فالأم لها السدس لوجود الفرع، والابن الباقي.</p>
+  <p class="calc-note" style="margin:8px 0 0"><b>محجوب:</b> الجدة (أم الأم) (محجوبة بالأم)</p>
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a><a href="https://www.islamweb.net/ar/fatwa/80046/%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%AB" target="_blank" rel="noopener">إسلام ويب — فتوى: نصيب الجدة في الميراث (رقم 80046)</a></p>
+</article>
+<article class="prob" id="p11" data-anim="p11">
+  <div class="prob-head">
+    <span class="prob-num">١١</span>
+    <h4>أب وجدة وبنت</h4>
+    <span class="tag">الأب والأم</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أب وجدة (أم الأب) وبنت.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الجدة من جهة الأب محجوبة بالأب، والبنت النصف، والأب السدس والباقي تعصيبًا.</p>
+  <p class="calc-note" style="margin:8px 0 0"><b>محجوب:</b> الجدة (أم الأب) (محجوبة بالأب)</p>
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a></p>
+</article><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://www.islamweb.net/ar/fatwa/80046/%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%AB" target="_blank" rel="noopener">إسلام ويب — فتوى: نصيب الجدة في الميراث (رقم 80046)</a><a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a><span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span></li></ul></div>
+</section>
+<section class="chapter" id="bab8">
+  <div class="num"><b>٨</b> الباب ٨</div>
+  <h2>البنات وبنات الابن</h2>
+  <p class="lead">البنت ممكن تاخد النصف، أو الثلثين، أو السدس تكملة، أو تبقى عصبة مع أخوها.</p>
+  <p>البنت لها ثلاثة أحوال: الواحدة لها النصف، والاثنتان فأكثر لهن الثلثان، ومع الابن تكون عصبة بالغير فيقسم المال للذكر مثل حظ الأنثيين.</p><h3>بنت الابن: أربعة أحوال</h3><ul><li>الواحدة لها النصف إذا لم تكن بنت صلبية.</li><li>الاثنتان فأكثر لهن الثلثان إذا لم تكن بنت صلبية.</li><li>مع بنت صلبية واحدة: السدس تكملة الثلثين.</li><li>مع ابن الابن: عصبة بالغير، للذكر مثل حظ الأنثيين.</li></ul><p>وإذا كانت بنت الصلب اثنتين فأكثر استغرقتا الثلثين، فلا شيء لبنت الابن إلا أن يكون معها ابن ابن يعصبها.</p><div class="note">القاعدة الذهبية: «الفرع يَحجب الفرع» — الابن يحجب ابن الابن وبنت الابن، وابن الابن يحجب من هو أنزل منه.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">شرح منتهى الإرادات — البهوتي، فصل في الحجب</a></li></ul></div></div>
+<article class="prob" id="p12" data-anim="p12">
+  <div class="prob-head">
+    <span class="prob-num">١٢</span>
+    <h4>ثلاث بنات</h4>
+    <span class="tag">البنات</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن ثلاث بنات، ولا وارث غيرهن.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للثلاث الثلثان فرضًا، والباقي يُرد عليهن عند عدم العصبة، فيقتسمن المال كله بالتساوي.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/fatwa/134026/%D8%A7%D9%84%D9%88%D8%B1%D8%AB%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%AF%D8%B3-%D9%88%D8%A7%D9%84%D8%AB%D9%84%D8%AB-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D9%88%D8%A7%D9%84%D8%AB%D9%85%D9%86" target="_blank" rel="noopener">إسلام ويب — فتوى: الورثة أصحاب السدس والثلث والنصف والثمن (رقم 134026)</a></p>
+</article>
+<article class="prob" id="p13" data-anim="p13">
+  <div class="prob-head">
+    <span class="prob-num">١٣</span>
+    <h4>بنت وبنت ابن وأم</h4>
+    <span class="tag">البنات</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن بنت وبنت ابن وأم.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> البنت النصف، وبنت الابن السدس تكملة الثلثين، والأم السدس، والباقي يُرد عليهم بنسبة فروضهم.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/fatwa/286438/%D8%AA%D9%88%D9%81%D9%8A-%D8%B9%D9%86-%D8%A3%D8%AE%D8%AA-%D8%B4%D9%82%D9%8A%D9%82%D8%A9-%D9%88%D8%A3%D8%AE%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%A8" target="_blank" rel="noopener">إسلام ويب — فتوى: توفي عن أخت شقيقة وأخت من الأب (رقم 286438)</a></p>
+</article>
+<article class="prob" id="p14" data-anim="p14">
+  <div class="prob-head">
+    <span class="prob-num">١٤</span>
+    <h4>بنتان وبنت ابن</h4>
+    <span class="tag">البنات</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن بنتين وبنت ابن.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> البنتان استغرقتا الثلثين، فسقطت بنت الابن إلا أن يكون معها ابن ابن يعصبها.</p>
+  <p class="calc-note" style="margin:8px 0 0"><b>محجوب:</b> بنت الابن (محجوبة باستغراق البنتين للثلثين)</p>
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a></p>
+</article>
+<article class="prob" id="p15" data-anim="p15">
+  <div class="prob-head">
+    <span class="prob-num">١٥</span>
+    <h4>بنت وابن</h4>
+    <span class="tag">البنات</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن بنت وابن.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> البنت مع الابن عصبة بالغير، والمال بينهما للذكر مثل حظ الأنثيين.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://quran.com/4/11" target="_blank" rel="noopener">القرآن الكريم — سورة النساء (الآيات ١١، ١٢، ١٧٦)</a></p>
+</article>
+<article class="prob" id="p16" data-anim="p16">
+  <div class="prob-head">
+    <span class="prob-num">١٦</span>
+    <h4>بنت وبنت ابن وابن ابن</h4>
+    <span class="tag">البنات</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن بنت وبنت ابن وابن ابن.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> البنت النصف، والباقي بين ابن الابن وبنت الابن للذكر مثل حظ الأنثيين.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a></p>
+</article>
+<article class="prob" id="p17" data-anim="p17">
+  <div class="prob-head">
+    <span class="prob-num">١٧</span>
+    <h4>بنت وابن ابن</h4>
+    <span class="tag">البنات</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن بنت وابن ابن.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> البنت النصف، وابن الابن عصبة يأخذ الباقي.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a></p>
+</article><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://www.islamweb.net/ar/fatwa/286438/%D8%AA%D9%88%D9%81%D9%8A-%D8%B9%D9%86-%D8%A3%D8%AE%D8%AA-%D8%B4%D9%82%D9%8A%D9%82%D8%A9-%D9%88%D8%A3%D8%AE%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%A8" target="_blank" rel="noopener">إسلام ويب — فتوى: توفي عن أخت شقيقة وأخت من الأب (رقم 286438)</a></li></ul></div>
+</section>
+<section class="chapter" id="bab9">
+  <div class="num"><b>٩</b> الباب ٩</div>
+  <h2>الإخوة والأخوات</h2>
+  <p class="lead">الأشقاء، ولأب، ولأم: لكل صنف حسابه، وفيه المسألة اللي خلت الصحابة يختلفون.</p>
+  <h3>الإخوة الأشقاء</h3><p>يُحجبون بالابن وابن الابن والأب. والأخت الشقيقة: الواحدة النصف، والاثنتان فأكثر الثلثان، ومع الأخ الشقيق تعصيب بالغير، ومع البنت أو بنت الابن تعصيب مع الغير فتأخذ الباقي.</p><h3>الإخوة لأب</h3><p>يُحجبون بكل ما يحجب الأشقاء، وزيادة: يُحجبون بالأخ الشقيق. والأخت لأب تأخذ السدس تكملة الثلثين مع الشقيقة الواحدة، وتسقط مع الشقيقتين.</p><h3>الإخوة لأم</h3><p>الواحد السدس، والاثنان فأكثر الثلث، يشتركون فيه بالتساوي، والذكر كالأنثى. ويُحجبون بالفرع الوارث وبالأب وبالجد. وهذا هو الموضع الوحيد في الفرائض الذي يستوي فيه الذكر والأنثى.</p><h3>المسألة المشتركة (الحمارية)</h3><p>زوج، وأم (أو جدة)، وأخوان لأم فأكثر، وأخ شقيق أو أكثر. يأخذ الزوج النصف، والأم السدس، والإخوة لأم الثلث، فلا يبقى للأشقاء شيء. فاختلف الصحابة: عمر وعثمان وزيد ومالك والشافعي على أن الأشقاء يشاركون الإخوة لأم في الثلث بالتساوي، وعلي وابن مسعود وأحمد على أن الأشقاء يسقطون ولا شيء لهم. وسميت «الحمارية» لأنهم قالوا: «هب أن أباهم كان حمارًا».</p>
+<article class="prob" id="p18" data-anim="p18">
+  <div class="prob-head">
+    <span class="prob-num">١٨</span>
+    <h4>أخت شقيقة وأخت لأب</h4>
+    <span class="tag">الإخوة والأخوات</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن أخت شقيقة وأخت لأب.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للشقيقة النصف، وللأخت لأب السدس تكملة الثلثين، والباقي يُرد عليهما، فتصح من أربعة: للشقيقة ثلاثة وللأخت لأب واحد.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/fatwa/286438/%D8%AA%D9%88%D9%81%D9%8A-%D8%B9%D9%86-%D8%A3%D8%AE%D8%AA-%D8%B4%D9%82%D9%8A%D9%82%D8%A9-%D9%88%D8%A3%D8%AE%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%A8" target="_blank" rel="noopener">إسلام ويب — فتوى: توفي عن أخت شقيقة وأخت من الأب (رقم 286438)</a></p>
+</article>
+<article class="prob" id="p19" data-anim="p19">
+  <div class="prob-head">
+    <span class="prob-num">١٩</span>
+    <h4>أختان شقيقتان وأم</h4>
+    <span class="tag">الإخوة والأخوات</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن أختين شقيقتين وأم.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للأختين الثلثان، وللأم السدس، والباقي يُرد عليهما بنسبة فروضهما.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a></p>
+</article>
+<article class="prob" id="p20" data-anim="p20">
+  <div class="prob-head">
+    <span class="prob-num">٢٠</span>
+    <h4>أخ شقيق وأخت شقيقة</h4>
+    <span class="tag">الإخوة والأخوات</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أخ شقيق وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الإخوة الأشقاء عصبة، للذكر مثل حظ الأنثيين.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://quran.com/4/11" target="_blank" rel="noopener">القرآن الكريم — سورة النساء (الآيات ١١، ١٢، ١٧٦)</a></p>
+</article>
+<article class="prob" id="p21" data-anim="p21">
+  <div class="prob-head">
+    <span class="prob-num">٢١</span>
+    <h4>بنت وأخت شقيقة</h4>
+    <span class="tag">الإخوة والأخوات</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن بنت وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> البنت النصف فرضًا، والأخت الشقيقة عصبة مع الغير (مع البنت) تأخذ الباقي.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a></p>
+</article>
+<article class="prob" id="p22" data-anim="p22">
+  <div class="prob-head">
+    <span class="prob-num">٢٢</span>
+    <h4>المسألة المشتركة (الحمارية)</h4>
+    <span class="tag">الإخوة والأخوات</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأم وأخوين لأم وأخ شقيق.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوج النصف، والأم السدس، والإخوة لأم الثلث. فلم يبق للأخ الشقيق شيء. والمسألة خلافية: مذهب مالك والشافعي (وهو المختار هنا) أن الأشقاء يشاركون الإخوة لأم في الثلث بالتساوي، ومذهب أحمد وابن مسعود أن الشقيق يسقط ولا شيء له. سميت «الحمارية» و«المشتركة».</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/library/content/94/4214/%D8%A8%D8%A7%D8%A8-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، باب ميراث المشتركة</a><a href="https://islamqa.info/ar/answers/496015" target="_blank" rel="noopener">الإسلام سؤال وجواب — سبب اختلاف الصحابة في المسألة المشتركة (رقم 496015)</a></p>
+</article>
+<article class="prob" id="p23" data-anim="p23">
+  <div class="prob-head">
+    <span class="prob-num">٢٣</span>
+    <h4>زوج وبنتان وأم وأخت شقيقة</h4>
+    <span class="tag">الإخوة والأخوات</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وبنتين وأم وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوج الربع، وللبنتين الثلثان، وللأم السدس، فاستغرقت الفروض التركة وعالت المسألة، وسقطت الأخت الشقيقة لعدم بقاء شيء تعصبه.</p>
+  <p class="calc-note" style="margin:8px 0 0"><b>محجوب:</b> الأخت الشقيقة (لا شيء لها بعد استغراق الفروض)</p>
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a></p>
+</article><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</a><a href="https://www.islamweb.net/ar/library/content/94/4214/%D8%A8%D8%A7%D8%A8-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، باب ميراث المشتركة</a><a href="https://islamqa.info/ar/answers/496015" target="_blank" rel="noopener">الإسلام سؤال وجواب — سبب اختلاف الصحابة في المسألة المشتركة (رقم 496015)</a></li></ul></div>
+</section>
+<section class="chapter" id="bab10">
+  <div class="num"><b>١٠</b> الباب ١٠</div>
+  <h2>الجد مع الإخوة</h2>
+  <p class="lead">أصعب باب في الفرائض، والصحابة نفسهم كانوا يحذّرون من الخوض فيه. هنشرحه بهدوء وبالمذهبين.</p>
+  <h3>الجد المقصود</h3><p>المراد بالجد هنا الجد الصحيح، وهو الذي لا تدخل في نسبته إلى الميت أنثى، كأب الأب وإن علا. أما الجد الفاسد — كأب الأم — فهو من ذوي الأرحام وليس من أصحاب الفروض.</p><p>ودليل توريثه من الكتاب: قوله تعالى ﴿وَلِأَبَوَيْهِ لِكُلِّ وَاحِدٍ مِّنْهُمَا السُّدُسُ مِمَّا تَرَكَ إِن كَانَ لَهُ وَلَدٌ﴾، فإن الجد يُسمّى أبًا مجازًا عند عدم وجود الأب الحقيقي؛ ومن قوله تعالى ﴿يَا بَنِي آدَمَ لَا يَفْتِنَنَّكُمُ الشَّيْطَانُ كَمَا أَخْرَجَ أَبَوَيْكُم مِّنَ الْجَنَّةِ﴾ فسمّى آدم أبًا وهو الجد الأعلى. ومن السنة حديث عمران بن حصين رضي الله عنه أن رجلًا أتى النبي ﷺ فقال: «إن ابني مات فمالي من ميراثه؟» فقال: «لك السدس»، فلما أدبر دعاه فقال: «لك سدس آخر»، فلما أدبر دعاه فقال: «إن السدس الآخر طعمة»، قال قتادة: «فلا يدرون مع أي شيء ورّثه»، قال: «أقل شيء ورّث الجد السدس».</p><p>وأجمع الفقهاء على أن الجد يرث عند عدم الأب، ولا يُعرف خلاف في ذلك. وأما الخلاف المعروف فهو ميراث الجد مع الإخوة.</p><h3>أحوال الجد الأربعة (بدون إخوة)</h3><div class="tblwrap"><table><thead><tr><th>الحالة</th><th>النصيب</th></tr></thead><tbody><tr><td>مع وجود الأب</td><td>لا يرث شيئًا</td></tr><tr><td>مع الفرع الوارث المذكر (ابن أو ابن ابن)</td><td>السدس فرضًا</td></tr><tr><td>مع الفرع الوارث المؤنث (بنت أو بنت ابن) وعدم الأب</td><td>السدس فرضًا والباقي تعصيبًا</td></tr><tr><td>عدم وجود الفرع الوارث ذكرًا كان أو أنثى</td><td>التعصيب فقط</td></tr></tbody></table></div><div class="note">وهذا هو نص المادة ٢١ من قانون المواريث المصري رقم ٧٧ لسنة ١٩٤٣: «إذا اجتمع الأب أو الجد مع البنت أو بنت الابن وإن نزل استحق السدس فرضًا والباقي بطريق التعصيب».<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span></li></ul></div></div><h3>الجد مع الإخوة: تحرير محل النزاع</h3><p>المتفق عليه أن الجد إذا اجتمع مع الإخوة لأم فإنه يسقطهم، لأنهم لا يرثون مع الجد بالإجماع. والخلاف في الإخوة الأشقاء أو لأب: هل يسقطهم الجد كما يسقطهم الأب، أم يرثون معه؟</p><h3>المذهبان</h3><p>المذهب الأول: الجد بمنزلة الأب فيحجب الإخوة والأخوات. وهو قول أبي بكر وابن عباس وعائشة وجماعة من الصحابة والتابعين، ومذهب أبي حنيفة. وحجتهم أن الجد يُسمّى أبًا، وأنه يأخذ السدس مع الابن وابن الابن كالأب، فيسقط الإخوة كما يسقطهم الأب.</p><p>المذهب الثاني: الإخوة يشاركون الجد. وهو قول عمر وعثمان وزيد بن ثابت وجماعة، ومذهب الشافعي ومالك وأحمد. وحجتهم أن ميراث الأشقاء ثابت بالقرآن ولا حاجب لهم، فلا يُحجبون إلا بنص أو إجماع أو قياس صحيح، وقد ساووا الجد في الاستحقاق لأنهم يدلون للميت بالأب.</p><div class="note">والذي جرى عليه العمل في مصر — بحسب ما في الكتاب اللي بنينا عليه الباب ده — هو مذهب الجمهور: الجد لا يسقط الإخوة، ويأخذ الأحظ له، مع مراعاة المادة ٢١. والفتوى النهائية للمفتي والحكم للمحكمة.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span><a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a></li></ul></div></div><h3>قاعدة «الأحظ» شرحها بالأمثلة</h3><p>إذا لم يكن مع الجد والإخوة صاحب فرض: فله الأحظ من أمرين، إما ثلث المال كله، وإما أن يقاسمهم كأنه أخ منهم (للذكر مثل حظ الأنثيين).</p><ul><li>جد وثلاثة إخوة: ثلث المال أوفر من المقاسمة، فيأخذ الثلث والباقي للإخوة.</li><li>جد وأخ واحد: المقاسمة أوفر، فيأخذ النصف.</li><li>جد وأخوان: الثلث والمقاسمة سواء.</li><li>جد وأخت واحدة: المقاسمة أوفر، له سهمان ولها سهم.</li></ul><p>وإذا كان معهم صاحب فرض: يأخذ صاحب الفرض فرضه، ثم يأخذ الجد الأحظ من ثلاثة: مقاسمة الإخوة لما بقي، أو ثلث ما بقي، أو سدس جميع المال. فإن لم يبق بعد الفروض إلا السدس أخذه وسقط الإخوة، إلا في المسألة الأكدرية.</p><p>وضابط ألا ينقص الجد عن الثلث: فما مات ميت ترك جدًا وأمًا وزوجة (أو زوجًا)، فللجد ضعف ما للأم، والأم لا تنقص عن السدس، فلا ينقص الجد عن مثلي السدس وهو الثلث.</p><h3>فروق بين الأب والجد</h3><ul><li>الجد لا يحجب الجدة، بخلاف الأب.</li><li>الأم مع الأب في العمريتين تأخذ ثلث الباقي، وأما مع الجد فعند أبي حنيفة تأخذ ثلث التركة كلها، وعند باقي الأئمة ثلث الباقي.</li><li>الجد عند الجمهور لا يسقط الإخوة، والأب يسقطهم بالإجماع.</li></ul><h3>مسألتان مشهورتان</h3><p>الأكدرية: زوج وأم وجد وأخت شقيقة أو لأب. للزوج النصف، وللأم الثلث، وللجد السدس، فتستغرق الفروض التركة وتسقط الأخت، لكنهم استثنوا هذه الصورة فأعطوا الأخت النصف فتعول المسألة إلى تسعة، ثم جمعوا نصيب الجد والأخت وقسموه للذكر مثل حظ الأنثيين، فصحت من سبعة وعشرين: للزوج تسعة، وللأم ستة، وللجد ثمانية، وللأخت أربعة. وسميت أكدرية لأنها «كدّرت» على زيد بن ثابت أصله.</p><p>المُعادة: جد وأخ شقيق وأخ لأب. الأخ لأب محجوب بالأخ الشقيق، لكنهم «أعادوه» أخًا شقيقًا في المقاسمة مع الجد، فصار الجد مع أخوين: له الثلث، والباقي للأخ الشقيق. ولا تكون المُعادة إلا إذا كان الأحظ للجد هو المقاسمة.</p><h3>ضابط الأحظ: إمتى المقاسمة وإمتى الثلث؟</h3><div class="tblwrap"><table><thead><tr><th>حال الإخوة مع الجد</th><th>الأحظ للجد</th></tr></thead><tbody><tr><td>أخ واحد، أو أخت واحدة، أو أخ وأخت، أو أختان، أو ثلاث أخوات</td><td>المقاسمة أوفر</td></tr><tr><td>أخوان، أو أخ وأختان، أو أربع أخوات</td><td>المقاسمة والثلث سواء</td></tr><tr><td>ثلاثة إخوة فأكثر، أو خمس أخوات فأكثر</td><td>الثلث أوفر</td></tr><tr><td>مع صاحب فرض: الفرض نصف أو أقل من نصف المستحق</td><td>المقاسمة أفضل</td></tr><tr><td>مع صاحب فرض: الفرض ثلثان</td><td>فالسدس أفضل إن كان معه أخت واحدة، وإن زادوا فالمقاسمة</td></tr><tr><td>مع صاحب فرض: استغرقت الفروض التركة</td><td>يُفرض له السدس وتَعول المسألة</td></tr></tbody></table></div><div class="note">ونص المادة ٢٢ من قانون المواريث المصري على حالات الجد مع الإخوة: المقاسمة كأخ، أو أخذ الباقي بعد أصحاب الفروض تعصيبًا، وألا ينقص عن السدس، ولا يُعتبر في المقاسمة من كان محجوبًا من الإخوة أو الأخوات لأب.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span><span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span></li></ul></div></div>
+<article class="prob" id="p42" data-anim="p42">
+  <div class="prob-head">
+    <span class="prob-num">٤٢</span>
+    <h4>جد وثلاثة إخوة أشقاء</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن جد وثلاثة إخوة أشقاء، ولا صاحب فرض معهم.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> لا صاحب فرض معهم، فللجد الأكثر من ثلث المال أو مقاسمتهم. وثلث المال هنا أكثر من المقاسمة (لأن الإخوة أكثر من مثليه)، فيأخذ الثلث والباقي للإخوة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p43" data-anim="p43">
+  <div class="prob-head">
+    <span class="prob-num">٤٣</span>
+    <h4>جد وأخ شقيق</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن جد وأخ شقيق.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> المقاسمة هنا أوفر للجد من الثلث، فيقاسم الأخ كأنه أخ مثله، ويقسم المال بينهما نصفين.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p44" data-anim="p44">
+  <div class="prob-head">
+    <span class="prob-num">٤٤</span>
+    <h4>زوجة وجد وثلاثة إخوة</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوجة وجد وثلاثة إخوة أشقاء.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوجة الربع، والباقي ثلاثة أرباع. والأحظ للجد هنا ثلث الباقي (ربع المال)، والباقي للإخوة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a></p>
+</article>
+<article class="prob" id="p45" data-anim="p45">
+  <div class="prob-head">
+    <span class="prob-num">٤٥</span>
+    <h4>أم وجد وأخت شقيقة</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن أم وجد وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للأم الثلث، والباقي (ثلثان) يقاسمه الجد الأخت: للجد سهمان وللأخت سهم، للذكر مثل حظ الأنثيين. فالمقاسمة أحظ للجد من ثلث الباقي.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a></p>
+</article>
+<article class="prob" id="p46" data-anim="p46">
+  <div class="prob-head">
+    <span class="prob-num">٤٦</span>
+    <h4>بنتان وجد وأخ شقيق</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن بنتين وجد وأخ شقيق.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للبنتين الثلثان، ويبقى السدس. ويستوي للجد هنا السدس والمقاسمة، فيأخذ السدس والباقي للأخ. وقد نصت المادة ٢١ من قانون المواريث المصري على أن الجد مع البنت أو بنت الابن يستحق السدس فرضًا والباقي تعصيبًا.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span></p>
+</article>
+<article class="prob" id="p47" data-anim="p47">
+  <div class="prob-head">
+    <span class="prob-num">٤٧</span>
+    <h4>المسألة الأكدرية</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأم وجد وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوج النصف، وللأم الثلث، وللجد السدس، فاستغرقت الفروض التركة وسقطت الأخت. لكنهم استثنوا هذه الصورة: تُعطى الأخت النصف فتعول المسألة إلى تسعة، ثم يُجمع نصيب الجد والأخت فيقتسمانه للذكر مثل حظ الأنثيين: للجد ثمانية وللأخت أربعة. سميت «الأكدرية» لأنها كدرت على زيد بن ثابت أصله.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a><a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a></p>
+</article>
+<article class="prob" id="p48" data-anim="p48">
+  <div class="prob-head">
+    <span class="prob-num">٤٨</span>
+    <h4>مسألة المُعادة</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن جد وأخ شقيق وأخ لأب.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الأخ لأب محجوب بالأخ الشقيق. لكنهم «أعادوا» الأخ لأب أخًا شقيقًا في المقاسمة مع الجد، فصار الجد مع أخوين: له الثلث، والباقي للأخ الشقيق. ولا تكون المُعادة إلا إذا كان الأحظ للجد هو المقاسمة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a></p>
+</article>
+<article class="prob" id="p49" data-anim="p49">
+  <div class="prob-head">
+    <span class="prob-num">٤٩</span>
+    <h4>جد وبنت</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن جد وبنت.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للبنت النصف، وللجد السدس فرضًا والباقي تعصيبًا. وهذا نص المادة ٢١ من قانون المواريث المصري: إذا اجتمع الجد مع البنت أو بنت الابن استحق السدس فرضًا والباقي بطريق التعصيب.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span><a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">روضة الطالبين — النووي، فصل ما يستحقه كل وارث</a></p>
+</article>
+<article class="prob" id="p50" data-anim="p50">
+  <div class="prob-head">
+    <span class="prob-num">٥٠</span>
+    <h4>بنت وزوجة وجد وأخ شقيق</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن بنت وزوجة وجد وأخ شقيق.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للبنت النصف، وللزوجة الثمن، والباقي ثلاثة أثمان يقسمه الجد مع الأخ الشقيق: للجد سهمان وللأخ سهم. والمقاسمة هنا أحظ للجد من ثلث الباقي (١/٨) ومن سدس المال (٤/٢٤)، لأن الفرض نصف أو أقل.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p51" data-anim="p51">
+  <div class="prob-head">
+    <span class="prob-num">٥١</span>
+    <h4>بنت ابن وزوجة وجد وأربع أخوات شقيقات</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن بنت ابن وزوجة وجد وأربع أخوات شقيقات.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> لبنت الابن النصف، وللزوجة الثمن، ويأخذ الجد السدس فرضًا؛ لأنه أحظ له من المقاسمة ومن ثلث الباقي، والباقي للأخوات الشقيقات يوزع بينهن بالسوية.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span></p>
+</article>
+<article class="prob" id="p52" data-anim="p52">
+  <div class="prob-head">
+    <span class="prob-num">٥٢</span>
+    <h4>بنتان وزوج وأم وجد وإخوة أشقاء</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن بنتين وزوج وأم وجد وإخوة أشقاء.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للبنتين الثلثان، وللزوج الربع لوجود الفرع، وللأم السدس، فاستغرقت الفروض التركة ولم يبق للجد شيء، فيُفرض له السدس وتَعول المسألة من ١٢ إلى ١٥، ويسقط الإخوة الأشقاء.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p61" data-anim="p61">
+  <div class="prob-head">
+    <span class="prob-num">٦١</span>
+    <h4>بنتان وأم وجد وإخوة أشقاء</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن بنتين وأم وجد وإخوة أشقاء.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للبنتين الثلثان، وللأم السدس، ويبقى السدس للجد فيأخذه ولا يشاركه فيه أحد، والإخوة الأشقاء لا شيء لهم لأنهم عصبة ولم يبق بعد الفروض شيء.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p62" data-anim="p62">
+  <div class="prob-head">
+    <span class="prob-num">٦٢</span>
+    <h4>زوج وبنتان وجد وإخوة — عول ١٢ إلى ١٣</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وبنتين وجد وإخوة أشقاء.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوج الربع لوجود الفرع، وللبنتين الثلثان، فيبقى واحد من اثني عشر وهو أقل من السدس، فيُفرض للجد السدس وتعول المسألة من ١٢ إلى ١٣، ولا شيء للإخوة.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span></p>
+</article>
+<article class="prob" id="p53" data-anim="p53">
+  <div class="prob-head">
+    <span class="prob-num">٥٣</span>
+    <h4>جد وأخوان — يستوي الثلث والمقاسمة</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن جد وأخوين شقيقين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الإخوة مثلان للجد، فالمقاسمة والثلث سواء: يأخذ الجد الثلث، والباقي للأخوين.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p54" data-anim="p54">
+  <div class="prob-head">
+    <span class="prob-num">٥٤</span>
+    <h4>جد وأربع أخوات — يستويان</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن جد وأربع أخوات شقيقات.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> المقاسمة هنا ستة أسهم: للجد سهمان ولكل أخت سهم، فيصيب الجد الثلث، وهو مساوٍ للثلث فيستويان.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p55" data-anim="p55">
+  <div class="prob-head">
+    <span class="prob-num">٥٥</span>
+    <h4>جد وأخ وأختان — يستويان</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن جد وأخ شقيق وأختين شقيقتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> المقاسمة ستة أسهم: للجد سهمان، وللأخ سهمان، ولكل أخت سهم، فيصيب الجد الثلث فيستويان.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p56" data-anim="p56">
+  <div class="prob-head">
+    <span class="prob-num">٥٦</span>
+    <h4>جد وأخت شقيقة — المقاسمة أفضل</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن جد وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> المقاسمة هنا للجد سهمان وللأخت سهم، وهي أوفر له من الثلث.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p57" data-anim="p57">
+  <div class="prob-head">
+    <span class="prob-num">٥٧</span>
+    <h4>جد وأخ وأخت — المقاسمة أفضل</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن جد وأخ شقيق وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> المقاسمة خمسة أسهم: للجد سهمان، وللأخ سهمان، وللأخت سهم. وهي أوفر للجد من الثلث.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p58" data-anim="p58">
+  <div class="prob-head">
+    <span class="prob-num">٥٨</span>
+    <h4>جد وأختان شقيقتان — المقاسمة أفضل</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن جد وأختين شقيقتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> المقاسمة أربعة أسهم: للجد سهمان ولكل أخت سهم، فيصيب الجد النصف، وهو أوفر من الثلث.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p59" data-anim="p59">
+  <div class="prob-head">
+    <span class="prob-num">٥٩</span>
+    <h4>جد وثلاث أخوات — المقاسمة أفضل</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن جد وثلاث أخوات شقيقات.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> المقاسمة خمسة أسهم: للجد سهمان ولكل أخت سهم، فيصيب الجد خمسين بالمئة، وهو أوفر من الثلث.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article>
+<article class="prob" id="p60" data-anim="p60">
+  <div class="prob-head">
+    <span class="prob-num">٦٠</span>
+    <h4>جد وخمس أخوات — الثلث أفضل</h4>
+    <span class="tag">الجد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن جد وخمس أخوات شقيقات.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الإخوة هنا أكثر من مثلي الجد، فالمقاسمة أقل من الثلث، فيأخذ الجد ثلث المال والباقي للأخوات.</p>
+  
+  <p class="prob-src">المصادر: <span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a></p>
+</article><div class="srcs"><b>المصادر:</b><ul><li><span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span><a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</a><a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</a><a href="https://www.islamweb.net/ar/library/content/15/4196/%D8%A8%D8%A7%D8%A8-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF" target="_blank" rel="noopener">المغني — ابن قدامة، باب ميراث الجد</a><a href="https://www.islamweb.net/ar/library/content/25/5472/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">نهاية المحتاج — الرملي، فصل في حكم الجد مع الإخوة</a><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span></li></ul></div>
+</section>
+<section class="chapter" id="bab11">
+  <div class="num"><b>١١</b> الباب ١١</div>
+  <h2>العول: لما الأنصبة تزيد على التركة</h2>
+  <p class="lead">ساعات الفروض بتطلع أكتر من المال. القرآن والسنة ما سكتوش عن ده، والحل اسمه العول.</p>
+  <p>العول: زيادة مجموع السهام على أصل المسألة، فيُزاد في أصل المسألة بقدر السهام، ويدخل النقص على الجميع بقدر حصصهم. وأصول المسائل سبعة: ٢، ٣، ٤، ٦، ٨، ١٢، ٢٤. أربعة منها لا تعول (٢، ٣، ٤، ٨)، وثلاثة تعول: الستة، والاثنا عشر، والأربعة والعشرون.</p><ul><li>الستة تعول إلى ٧ و٨ و٩ و١٠.</li><li>الاثنا عشر تعول إلى ١٣ و١٥ و١٧.</li><li>الأربعة والعشرون تعول إلى ٢٧ فقط.</li></ul><p>وأول من قضى بالعول عمر بن الخطاب رضي الله عنه، حين ازدحمت الفروض في زمنه، فقال: «لا أدري من قدّمه الله فأقدّمه، ولا من أخّره فأؤخّره، ولكني رأيت رأيًا… أن أدخل النقص على الجميع». وخالفه ابن عباس رضي الله عنه وقال: «لو قدّموا من قدّم الله وأخروا من أخّر الله ما عالت فريضة»، والجمهور على العول.</p><div class="note">ملاحظة لطيفة من كتب الفرائض: إذا عالت الستة إلى عشرة أو تسعة أو ثمانية فالميت امرأة قطعًا، وإذا عالت الاثنا عشر إلى سبعة عشر فالميت ذكر.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a></li></ul></div></div>
+<article class="prob" id="p28" data-anim="p28">
+  <div class="prob-head">
+    <span class="prob-num">٢٨</span>
+    <h4>زوج وأختان شقيقتان — عول ٦ إلى ٧</h4>
+    <span class="tag">العول</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأختين شقيقتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوج النصف، وللأختين الثلثان، فأصل المسألة ستة وتعول إلى سبعة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a><a href="https://www.islamweb.net/ar/library/content/15/4174/%D8%A8%D8%A7%D8%A8-%D8%A3%D8%B5%D9%88%D9%84-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D8%B9%D9%88%D9%84" target="_blank" rel="noopener">المغني — ابن قدامة، باب أصول سهام الفرائض التي تعول</a></p>
+</article>
+<article class="prob" id="p29" data-anim="p29">
+  <div class="prob-head">
+    <span class="prob-num">٢٩</span>
+    <h4>زوج وأم وأخت شقيقة — أول مسألة عالت</h4>
+    <span class="tag">العول</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأم وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوج النصف، والأم الثلث، والشقيقة النصف، فأصلها ستة وتعول إلى ثمانية. وهي أول مسألة عالت في الإسلام، وقعت في خلافة عمر رضي الله عنه.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a></p>
+</article>
+<article class="prob" id="p30" data-anim="p30">
+  <div class="prob-head">
+    <span class="prob-num">٣٠</span>
+    <h4>زوج وأم وثلاث أخوات متفرقات — عول ٦ إلى ٩</h4>
+    <span class="tag">العول</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأم وأخت لأم وأخت شقيقة وأخت لأب.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوج النصف، والأم السدس لعدد الإخوة، وللأخت لأم السدس، وللشقيقة النصف، وللأخت لأب السدس تكملة الثلثين، فأصلها ستة وتعول إلى تسعة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a></p>
+</article>
+<article class="prob" id="p31" data-anim="p31">
+  <div class="prob-head">
+    <span class="prob-num">٣١</span>
+    <h4>أم الفروخ — عول ٦ إلى ١٠</h4>
+    <span class="tag">العول</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأم وأختين لأم وأختين شقيقتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> الزوج النصف، والأم السدس، وللأختين لأم الثلث، وللأختين الشقيقتين الثلثان، فأصلها ستة وتعول إلى عشرة. وتسمى «أم الفروخ» لأنها أكثر مسائل العول.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a></p>
+</article>
+<article class="prob" id="p32" data-anim="p32">
+  <div class="prob-head">
+    <span class="prob-num">٣٢</span>
+    <h4>زوجة وجدة وأختان شقيقتان — عول ١٢ إلى ١٣</h4>
+    <span class="tag">العول</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوجة وجدة وأختين شقيقتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوجة الربع، وللجدة السدس، وللأختين الثلثان، فأصلها اثنا عشر وتعول إلى ثلاثة عشر.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a></p>
+</article>
+<article class="prob" id="p33" data-anim="p33">
+  <div class="prob-head">
+    <span class="prob-num">٣٣</span>
+    <h4>زوجة وأختان لأم وأختان شقيقتان — عول ١٢ إلى ١٥</h4>
+    <span class="tag">العول</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوجة وأختين لأم وأختين شقيقتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوجة الربع، وللأختين لأم الثلث، وللأختين الشقيقتين الثلثان، فأصلها اثنا عشر وتعول إلى خمسة عشر.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a></p>
+</article>
+<article class="prob" id="p34" data-anim="p34">
+  <div class="prob-head">
+    <span class="prob-num">٣٤</span>
+    <h4>زوجة وأم وأختان لأم وأختان شقيقتان — عول ١٢ إلى ١٧</h4>
+    <span class="tag">العول</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوجة وأم وأختين لأم وأختين شقيقتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوجة الربع، وللأم السدس، وللأختين لأم الثلث، وللأختين الشقيقتين الثلثان، فأصلها اثنا عشر وتعول إلى سبعة عشر.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a></p>
+</article>
+<article class="prob" id="p35" data-anim="p35">
+  <div class="prob-head">
+    <span class="prob-num">٣٥</span>
+    <h4>المنبرية — عول ٢٤ إلى ٢٧</h4>
+    <span class="tag">العول</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن زوجة وأبوين وبنتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوجة الثمن، وللأبوين السدسان، وللبنتين الثلثان، فأصلها أربعة وعشرون وتعول إلى سبعة وعشرين. سميت «المنبرية» لأن عليًا رضي الله عنه سئل عنها وهو على المنبر فقال: «صار ثمنها تسعًا».</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a><a href="https://www.islamweb.net/ar/library/content/15/4174/%D8%A8%D8%A7%D8%A8-%D8%A3%D8%B5%D9%88%D9%84-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D8%B9%D9%88%D9%84" target="_blank" rel="noopener">المغني — ابن قدامة، باب أصول سهام الفرائض التي تعول</a></p>
+</article><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</a><a href="https://www.islamweb.net/ar/library/content/15/4174/%D8%A8%D8%A7%D8%A8-%D8%A3%D8%B5%D9%88%D9%84-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D8%B9%D9%88%D9%84" target="_blank" rel="noopener">المغني — ابن قدامة، باب أصول سهام الفرائض التي تعول</a><a href="https://quran.com/4/11" target="_blank" rel="noopener">القرآن الكريم — سورة النساء (الآيات ١١، ١٢، ١٧٦)</a></li></ul></div>
+</section>
+<section class="chapter" id="bab12">
+  <div class="num"><b>١٢</b> الباب ١٢</div>
+  <h2>الرد: لما المال يفضل عن الأنصبة</h2>
+  <p class="lead">العكس: الفروض أقل من التركة ومفيش عصبة. الباقي بيروح لمين؟</p>
+  <p>الرد: أن تنقص الفروض عن استيعاب المال ولا توجد عصبة، فيُرد الباقي على أصحاب الفروض بنسبة فروضهم — إلا الزوج والزوجة فلا يُرد عليهما.</p><h3>الخلاف في الرد</h3><p>الشافعي رحمه الله يمنع الرد مع وجود بيت المال، ووافقه في ذلك زيد بن ثابت ومالك والأوزاعي وغيرهم. وذهب أبو حنيفة وأهل العراق إلى الرد، وهو قول علي وابن مسعود وابن عباس رضي الله عنهم. وعند عدم بيت المال فالضرورة تدعو إلى الرد.</p><h3>كيفية الرد</h3><p>على قول من يقول بالرد: يُرد على كل ذي سهم بقدر سهمه، إلا على الزوج والزوجة. وابن مسعود كان لا يرد على أربع مع أربع: على بنت الابن مع بنت الصلب، وعلى الأخت لأب مع الأخت الشقيقة، وعلى ولد الأم مع الأم، وعلى الجد مع ذي سهم.</p><div class="note">الموقع بيحسب أمثلة الرد على قول الجمهور القائلين به (الحنفية والحنابلة): الباقي يُرد على أصحاب الفروض نسبًا بنسبة فروضهم، ولا يُرد على الزوج والزوجة. ولو كان الباقي بعد الزوجية ولا يوجد من يُرد عليه، فمحله بيت المال أو ذوو الأرحام على الخلاف.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a></li></ul></div></div>
+<article class="prob" id="p36" data-anim="p36">
+  <div class="prob-head">
+    <span class="prob-num">٣٦</span>
+    <h4>أم وبنت</h4>
+    <span class="tag">الرد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أم وبنت.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للأم السدس وللبنت النصف، والباقي يُرد عليهما بنسبة فروضهما، فيصير المال بينهما على أربعة: للأم سهم وللبنت ثلاثة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a></p>
+</article>
+<article class="prob" id="p37" data-anim="p37">
+  <div class="prob-head">
+    <span class="prob-num">٣٧</span>
+    <h4>أم وأخت شقيقة</h4>
+    <span class="tag">الرد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن أم وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للأم الثلث وللأخت النصف، والباقي يُرد عليهما، فيصح المال من خمسة: للأم سهمان وللأخت ثلاثة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a></p>
+</article>
+<article class="prob" id="p38" data-anim="p38">
+  <div class="prob-head">
+    <span class="prob-num">٣٨</span>
+    <h4>أم وبنتان</h4>
+    <span class="tag">الرد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن أم وبنتين.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للأم السدس وللبنتين الثلثان، والباقي يُرد عليهن، فتصح من خمسة: للأم سهم وللبنتين أربعة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a></p>
+</article>
+<article class="prob" id="p39" data-anim="p39">
+  <div class="prob-head">
+    <span class="prob-num">٣٩</span>
+    <h4>زوجة وأخت لأم وأخت شقيقة</h4>
+    <span class="tag">الرد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوجة وأخت لأم وأخت شقيقة.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوجة الربع، وللأخت لأم السدس، وللشقيقة النصف، ويبقى نصف سدس يُرد على الأختين دون الزوجة، فتصح من ستة عشر: للزوجة أربعة، وللأخت لأم ثلاثة، وللشقيقة تسعة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a></p>
+</article>
+<article class="prob" id="p40" data-anim="p40">
+  <div class="prob-head">
+    <span class="prob-num">٤٠</span>
+    <h4>زوج وأم وبنت</h4>
+    <span class="tag">الرد</span>
+  </div>
+  <p class="prob-intro">توفيت امرأة عن زوج وأم وبنت.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوج الربع، وللأم السدس، وللبنت النصف، والباقي يُرد على الأم والبنت، فتصح من ستة عشر.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a></p>
+</article>
+<article class="prob" id="p41" data-anim="p41">
+  <div class="prob-head">
+    <span class="prob-num">٤١</span>
+    <h4>زوجة وبنت</h4>
+    <span class="tag">الرد</span>
+  </div>
+  <p class="prob-intro">توفي رجل عن زوجة وبنت.</p>
+  <div class="anim-slot"></div>
+  <p class="prob-why"><b>السبب:</b> للزوجة الثمن، وللبنت النصف، والباقي يُرد على البنت وحدها لأن الزوجة لا يُرد عليها، فتصح من ثمانية: للزوجة سهم وللبنت سبعة.</p>
+  
+  <p class="prob-src">المصادر: <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a><a href="https://www.islamweb.net/ar/library/content/15/4174/%D8%A8%D8%A7%D8%A8-%D8%A3%D8%B5%D9%88%D9%84-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D8%B9%D9%88%D9%84" target="_blank" rel="noopener">المغني — ابن قدامة، باب أصول سهام الفرائض التي تعول</a></p>
+</article><div class="srcs"><b>المصادر:</b><ul><li><a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">الحاوي الكبير — الماوردي، فصل في الرد</a><a href="https://www.islamweb.net/ar/library/content/15/4174/%D8%A8%D8%A7%D8%A8-%D8%A3%D8%B5%D9%88%D9%84-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D8%B9%D9%88%D9%84" target="_blank" rel="noopener">المغني — ابن قدامة، باب أصول سهام الفرائض التي تعول</a></li></ul></div>
+</section>
+<section class="chapter" id="bab13">
+  <div class="num"><b>١٣</b> الباب ١٣</div>
+  <h2>من الورقة للواقع: خطوات وقانون</h2>
+  <p class="lead">إزاي تنقّلي اللي اتعلمتيه لتركة حقيقية، وإيه اللي القانون المصري بيحكم فيه.</p>
+  <h3>سبع خطوات لأي تركة</h3><ul><li>حصر الورثة: من موجود فعلًا وقت الوفاة، ومراجعة شهادة الوفاة وإعلام الوراثة.</li><li>إخراج الحقوق المقدمة: تجهيز ودفن، ثم ديون، ثم وصية في حدود الثلث.</li><li>استبعاد من لا يرث: لموانع (اختلاف الدين، القتل، الرق) أو لشك في الاستحقاق.</li><li>تحديد أصحاب الفروض وفرض كل واحد.</li><li>حساب أصل المسألة من مخارج الفروض.</li><li>النظر في العول أو الرد إن وُجد.</li><li>التقسيم النهائي بالأسهم وبالمبلغ، وتوثيق القسمة.</li></ul><h3>القانون المصري: المرجع في التطبيق</h3><p>قانون المواريث المصري رقم ٧٧ لسنة ١٩٤٣ هو المرجع العملي في مصر، والكتاب اللي بنينا عليه باب الجد بيذكر منه:</p><ul><li>المادة ٩: في تعريف الجد الصحيح والجد الفاسد، وأن الجد الصحيح هو الذي لا تدخل في نسبته إلى الميت أنثى.</li><li>المادة ٢١: «إذا اجتمع الأب أو الجد مع البنت أو بنت الابن وإن نزل استحق السدس فرضًا والباقي بطريق التعصيب».</li><li>المادة ٢٢: حالات الجد مع الإخوة والأخوات لأبوين أو لأب: المقاسمة كأخ، أو أخذ الباقي بعد أصحاب الفروض تعصيبًا، وألا ينقص عن السدس، ولا يُعتبر في المقاسمة من كان محجوبًا من الإخوة أو الأخوات لأب.</li></ul><div class="note">في القانون المصري أحكام إضافية مشروحة في مواضعها، زي الوصية الواجبة وتقسيم التركة على الفروض والعصبات. الموقع بيشرح قواعد الفرائض، والقانون هو اللي يحكم في التطبيق.<div class="srcs" style="border:0;padding:0;margin:6px 0 0"><ul><li><span>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</span><span>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</span></li></ul></div></div><h3>قبل ما توقّعي على أي قسمة</h3><p>أمر التركات خطير، وفيه تفاصيل ما بتظهرش في المسائل التعليمية: وارث مش معروف، أو حمل في بطن، أو وصية، أو دين، أو اختلاف في التطبيق. عشان كده الفتوى النهائية للمفتي، والحكم للمحكمة المختصة، والقسمة بتتوثّق.</p>
+</section>
+
+    <section class="chapter" id="library">
+      <div class="num"><b>§</b> فهرس المسائل</div>
+      <h2>مكتبة المسائل</h2>
+      <p class="lead">٦٢ مسألة محلولة، مقسّمة على أبوابها. اضغطي على أي مسألة تروحيلها على طول.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px" id="chips"><button class="btn ghost chip" data-tag="الكل" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">الكل</button><button class="btn ghost chip" data-tag="الزوج والزوجة" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">الزوج والزوجة</button><button class="btn ghost chip" data-tag="الأب والأم" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">الأب والأم</button><button class="btn ghost chip" data-tag="البنات" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">البنات</button><button class="btn ghost chip" data-tag="الإخوة والأخوات" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">الإخوة والأخوات</button><button class="btn ghost chip" data-tag="الحجب" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">الحجب</button><button class="btn ghost chip" data-tag="العول" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">العول</button><button class="btn ghost chip" data-tag="الرد" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">الرد</button><button class="btn ghost chip" data-tag="الجد" style="color:#0d4234;border-color:#0d4234;padding:6px 14px;font-size:13px">الجد</button></div>
+      <div class="liblist" id="liblist"><a class="libitem" data-tag="الزوج والزوجة" href="#p01"><span class="ln">١</span> زوج وأخ شقيق<span class="lt">الزوج والزوجة</span></a><a class="libitem" data-tag="الزوج والزوجة" href="#p02"><span class="ln">٢</span> زوجة وابن<span class="lt">الزوج والزوجة</span></a><a class="libitem" data-tag="الزوج والزوجة" href="#p03"><span class="ln">٣</span> أربع زوجات وابن وبنت<span class="lt">الزوج والزوجة</span></a><a class="libitem" data-tag="الزوج والزوجة" href="#p04"><span class="ln">٤</span> زوج وأم وأب — العُمَريّة الأولى<span class="lt">الزوج والزوجة</span></a><a class="libitem" data-tag="الزوج والزوجة" href="#p05"><span class="ln">٥</span> زوجة وأم وأب — العُمَريّة الثانية<span class="lt">الزوج والزوجة</span></a><a class="libitem" data-tag="الزوج والزوجة" href="#p06"><span class="ln">٦</span> زوج وبنت<span class="lt">الزوج والزوجة</span></a><a class="libitem" data-tag="الأب والأم" href="#p07"><span class="ln">٧</span> أب وبنت<span class="lt">الأب والأم</span></a><a class="libitem" data-tag="الأب والأم" href="#p08"><span class="ln">٨</span> أب وابن<span class="lt">الأب والأم</span></a><a class="libitem" data-tag="الأب والأم" href="#p09"><span class="ln">٩</span> زوج وأم وأخوان لأم<span class="lt">الأب والأم</span></a><a class="libitem" data-tag="الأب والأم" href="#p10"><span class="ln">١٠</span> أم وجدة وابن<span class="lt">الأب والأم</span></a><a class="libitem" data-tag="الأب والأم" href="#p11"><span class="ln">١١</span> أب وجدة وبنت<span class="lt">الأب والأم</span></a><a class="libitem" data-tag="البنات" href="#p12"><span class="ln">١٢</span> ثلاث بنات<span class="lt">البنات</span></a><a class="libitem" data-tag="البنات" href="#p13"><span class="ln">١٣</span> بنت وبنت ابن وأم<span class="lt">البنات</span></a><a class="libitem" data-tag="البنات" href="#p14"><span class="ln">١٤</span> بنتان وبنت ابن<span class="lt">البنات</span></a><a class="libitem" data-tag="البنات" href="#p15"><span class="ln">١٥</span> بنت وابن<span class="lt">البنات</span></a><a class="libitem" data-tag="البنات" href="#p16"><span class="ln">١٦</span> بنت وبنت ابن وابن ابن<span class="lt">البنات</span></a><a class="libitem" data-tag="البنات" href="#p17"><span class="ln">١٧</span> بنت وابن ابن<span class="lt">البنات</span></a><a class="libitem" data-tag="الإخوة والأخوات" href="#p18"><span class="ln">١٨</span> أخت شقيقة وأخت لأب<span class="lt">الإخوة والأخوات</span></a><a class="libitem" data-tag="الإخوة والأخوات" href="#p19"><span class="ln">١٩</span> أختان شقيقتان وأم<span class="lt">الإخوة والأخوات</span></a><a class="libitem" data-tag="الإخوة والأخوات" href="#p20"><span class="ln">٢٠</span> أخ شقيق وأخت شقيقة<span class="lt">الإخوة والأخوات</span></a><a class="libitem" data-tag="الإخوة والأخوات" href="#p21"><span class="ln">٢١</span> بنت وأخت شقيقة<span class="lt">الإخوة والأخوات</span></a><a class="libitem" data-tag="الإخوة والأخوات" href="#p22"><span class="ln">٢٢</span> المسألة المشتركة (الحمارية)<span class="lt">الإخوة والأخوات</span></a><a class="libitem" data-tag="الإخوة والأخوات" href="#p23"><span class="ln">٢٣</span> زوج وبنتان وأم وأخت شقيقة<span class="lt">الإخوة والأخوات</span></a><a class="libitem" data-tag="الحجب" href="#p24"><span class="ln">٢٤</span> ابن وجد<span class="lt">الحجب</span></a><a class="libitem" data-tag="الحجب" href="#p25"><span class="ln">٢٥</span> ابن ابن وأخ شقيق<span class="lt">الحجب</span></a><a class="libitem" data-tag="الحجب" href="#p26"><span class="ln">٢٦</span> أب وجدة من جهة الأب<span class="lt">الحجب</span></a><a class="libitem" data-tag="الحجب" href="#p27"><span class="ln">٢٧</span> أم وجدة من جهة الأم<span class="lt">الحجب</span></a><a class="libitem" data-tag="العول" href="#p28"><span class="ln">٢٨</span> زوج وأختان شقيقتان — عول ٦ إلى ٧<span class="lt">العول</span></a><a class="libitem" data-tag="العول" href="#p29"><span class="ln">٢٩</span> زوج وأم وأخت شقيقة — أول مسألة عالت<span class="lt">العول</span></a><a class="libitem" data-tag="العول" href="#p30"><span class="ln">٣٠</span> زوج وأم وثلاث أخوات متفرقات — عول ٦ إلى ٩<span class="lt">العول</span></a><a class="libitem" data-tag="العول" href="#p31"><span class="ln">٣١</span> أم الفروخ — عول ٦ إلى ١٠<span class="lt">العول</span></a><a class="libitem" data-tag="العول" href="#p32"><span class="ln">٣٢</span> زوجة وجدة وأختان شقيقتان — عول ١٢ إلى ١٣<span class="lt">العول</span></a><a class="libitem" data-tag="العول" href="#p33"><span class="ln">٣٣</span> زوجة وأختان لأم وأختان شقيقتان — عول ١٢ إلى ١٥<span class="lt">العول</span></a><a class="libitem" data-tag="العول" href="#p34"><span class="ln">٣٤</span> زوجة وأم وأختان لأم وأختان شقيقتان — عول ١٢ إلى ١٧<span class="lt">العول</span></a><a class="libitem" data-tag="العول" href="#p35"><span class="ln">٣٥</span> المنبرية — عول ٢٤ إلى ٢٧<span class="lt">العول</span></a><a class="libitem" data-tag="الرد" href="#p36"><span class="ln">٣٦</span> أم وبنت<span class="lt">الرد</span></a><a class="libitem" data-tag="الرد" href="#p37"><span class="ln">٣٧</span> أم وأخت شقيقة<span class="lt">الرد</span></a><a class="libitem" data-tag="الرد" href="#p38"><span class="ln">٣٨</span> أم وبنتان<span class="lt">الرد</span></a><a class="libitem" data-tag="الرد" href="#p39"><span class="ln">٣٩</span> زوجة وأخت لأم وأخت شقيقة<span class="lt">الرد</span></a><a class="libitem" data-tag="الرد" href="#p40"><span class="ln">٤٠</span> زوج وأم وبنت<span class="lt">الرد</span></a><a class="libitem" data-tag="الرد" href="#p41"><span class="ln">٤١</span> زوجة وبنت<span class="lt">الرد</span></a><a class="libitem" data-tag="الجد" href="#p42"><span class="ln">٤٢</span> جد وثلاثة إخوة أشقاء<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p43"><span class="ln">٤٣</span> جد وأخ شقيق<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p44"><span class="ln">٤٤</span> زوجة وجد وثلاثة إخوة<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p45"><span class="ln">٤٥</span> أم وجد وأخت شقيقة<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p46"><span class="ln">٤٦</span> بنتان وجد وأخ شقيق<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p47"><span class="ln">٤٧</span> المسألة الأكدرية<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p48"><span class="ln">٤٨</span> مسألة المُعادة<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p49"><span class="ln">٤٩</span> جد وبنت<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p50"><span class="ln">٥٠</span> بنت وزوجة وجد وأخ شقيق<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p51"><span class="ln">٥١</span> بنت ابن وزوجة وجد وأربع أخوات شقيقات<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p52"><span class="ln">٥٢</span> بنتان وزوج وأم وجد وإخوة أشقاء<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p53"><span class="ln">٥٣</span> جد وأخوان — يستوي الثلث والمقاسمة<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p54"><span class="ln">٥٤</span> جد وأربع أخوات — يستويان<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p55"><span class="ln">٥٥</span> جد وأخ وأختان — يستويان<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p56"><span class="ln">٥٦</span> جد وأخت شقيقة — المقاسمة أفضل<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p57"><span class="ln">٥٧</span> جد وأخ وأخت — المقاسمة أفضل<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p58"><span class="ln">٥٨</span> جد وأختان شقيقتان — المقاسمة أفضل<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p59"><span class="ln">٥٩</span> جد وثلاث أخوات — المقاسمة أفضل<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p60"><span class="ln">٦٠</span> جد وخمس أخوات — الثلث أفضل<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p61"><span class="ln">٦١</span> بنتان وأم وجد وإخوة أشقاء<span class="lt">الجد</span></a><a class="libitem" data-tag="الجد" href="#p62"><span class="ln">٦٢</span> زوج وبنتان وجد وإخوة — عول ١٢ إلى ١٣<span class="lt">الجد</span></a></div>
+    </section>
+
+    <section class="calc" id="calc">
+      <div class="num" style="font-family:Amiri,serif;color:#b58a3c">∑ الحاسبة</div>
+      <h2 style="font-family:Amiri,serif;margin:6px 0 4px">حاسبة الميراث</h2>
+      <p class="lead" style="color:#5d6b62;border-inline-start:3px solid #e8d7ac;padding-inline-start:12px">حدّدي الورثة الموجودين وقيمة التركة، والحاسبة تطلعلك أصل المسألة، ونصيب كل وارث ككسر وبالجنيه، والعول أو الرد، ومين اتحجب وليه — ونفس المسألة بالحركة.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
+        <button class="btn ghost" data-example="a" style="color:#0d4234;border-color:#0d4234">مثال: زوج وأم وأخ شقيق</button>
+        <button class="btn ghost" data-example="b" style="color:#0d4234;border-color:#0d4234">مثال: زوجة وبنتان وأب</button>
+        <button class="btn ghost" data-example="c" style="color:#0d4234;border-color:#0d4234">مثال: المنبرية</button>
+        <button class="btn ghost" data-example="e" style="color:#0d4234;border-color:#0d4234">مثال: أم الفروخ</button>
+      </div>
+      <div class="calc-grid" id="calcForm"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn" id="calcBtn">احسبي الأنصبة</button>
+        <button class="btn ghost" id="calcReset" style="color:#0d4234;border-color:#0d4234">تفريغ</button>
+      </div>
+      <div class="calc-out" id="calcOut"></div>
+      <div class="warn" style="margin-top:16px">الحاسبة لا تحسب حالة الجد مع الإخوة (لها بابها الخاص)، ولا تشمل الوصية الواجبة ولا التطبيقات الخاصة بكل قانون. النتيجة تعليمية، والتطبيق النهائي للمحكمة والمفتي.</div>
+    </section>
+
+    <section class="chapter" id="sources">
+      <div class="num"><b>§</b> المراجع</div>
+      <h2>المصادر</h2>
+      <p class="lead">كل حكم في الموقع راجع لمصدر مكتوب، ودي القائمة كاملة. الكتب من مكتبة إسلام ويب، والفتاوى من إسلام ويب والإسلام سؤال وجواب، وصفحات الكتاب من كتاب «بحوث فقه المواريث والوصايا».</p>
+      <div class="srcs" style="border:0"><ul style="line-height:2.1"><li><b>المبدع في شرح المقنع — ابن مفلح الحنبلي، باب ميراث ذوي الفروض</b> — <a href="https://www.islamweb.net/ar/library/content/96/1836/index.php" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/96/1836/index.php</a></li><li><b>روضة الطالبين — النووي، فصل ما يستحقه كل وارث</b> — <a href="https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/95/1156/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%87-%D9%83%D9%84-%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%84%D9%8A%D9%87%D9%85</a></li><li><b>روضة الطالبين — النووي، الباب الثاني في بيان العصبات وترتيبهم</b> — <a href="https://www.islamweb.net/ar/library/content/95/1166/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D8%A7%D8%AA-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D9%87%D9%85" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/95/1166/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D8%A7%D8%AA-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D9%87%D9%85</a></li><li><b>روضة الطالبين — النووي، الباب الثالث في ميراث الجد مع الإخوة</b> — <a href="https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/95/1168/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9</a></li><li><b>المغني — ابن قدامة، باب ميراث الجد</b> — <a href="https://www.islamweb.net/ar/library/content/15/4196/%D8%A8%D8%A7%D8%A8-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/15/4196/%D8%A8%D8%A7%D8%A8-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AC%D8%AF</a></li><li><b>المغني — ابن قدامة، باب أصول سهام الفرائض التي تعول</b> — <a href="https://www.islamweb.net/ar/library/content/15/4174/%D8%A8%D8%A7%D8%A8-%D8%A3%D8%B5%D9%88%D9%84-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D8%B9%D9%88%D9%84" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/15/4174/%D8%A8%D8%A7%D8%A8-%D8%A3%D8%B5%D9%88%D9%84-%D8%B3%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D8%B9%D9%88%D9%84</a></li><li><b>الحاوي الكبير — الماوردي، فصل في الرد</b> — <a href="https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/94/4236/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF</a></li><li><b>شرح منتهى الإرادات — البهوتي، فصل في الحجب</b> — <a href="https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/21/2687/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A8</a></li><li><b>الحاوي الكبير — الماوردي، باب ميراث المشتركة</b> — <a href="https://www.islamweb.net/ar/library/content/94/4214/%D8%A8%D8%A7%D8%A8-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/94/4214/%D8%A8%D8%A7%D8%A8-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9</a></li><li><b>الاختيار لتعليل المختار — الموصلي، فصل العول وأصول المسائل</b> — <a href="https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/91/565/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D9%84-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84</a></li><li><b>إسلام ويب — فتوى: الورثة أصحاب السدس والثلث والنصف والثمن (رقم 134026)</b> — <a href="https://www.islamweb.net/ar/fatwa/134026/%D8%A7%D9%84%D9%88%D8%B1%D8%AB%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%AF%D8%B3-%D9%88%D8%A7%D9%84%D8%AB%D9%84%D8%AB-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D9%88%D8%A7%D9%84%D8%AB%D9%85%D9%86" target="_blank" rel="noopener">https://www.islamweb.net/ar/fatwa/134026/%D8%A7%D9%84%D9%88%D8%B1%D8%AB%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%AF%D8%B3-%D9%88%D8%A7%D9%84%D8%AB%D9%84%D8%AB-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D9%88%D8%A7%D9%84%D8%AB%D9%85%D9%86</a></li><li><b>إسلام ويب — فتوى: إحدى المسألتين العُمَريّتين (رقم 15603)</b> — <a href="https://www.islamweb.net/ar/fatwa/15603/%D9%85%D8%B3%D8%A3%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D9%84-%D9%87%D9%8A-%D8%A5%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%A3%D9%84%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A%D8%AA%D9%86" target="_blank" rel="noopener">https://www.islamweb.net/ar/fatwa/15603/%D9%85%D8%B3%D8%A3%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D9%84-%D9%87%D9%8A-%D8%A5%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%A3%D9%84%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A%D8%AA%D9%86</a></li><li><b>إسلام ويب — فتوى: نصيب الجدة في الميراث (رقم 80046)</b> — <a href="https://www.islamweb.net/ar/fatwa/80046/%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%AB" target="_blank" rel="noopener">https://www.islamweb.net/ar/fatwa/80046/%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%AB</a></li><li><b>إسلام ويب — فتوى: توفي عن أخت شقيقة وأخت من الأب (رقم 286438)</b> — <a href="https://www.islamweb.net/ar/fatwa/286438/%D8%AA%D9%88%D9%81%D9%8A-%D8%B9%D9%86-%D8%A3%D8%AE%D8%AA-%D8%B4%D9%82%D9%8A%D9%82%D8%A9-%D9%88%D8%A3%D8%AE%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%A8" target="_blank" rel="noopener">https://www.islamweb.net/ar/fatwa/286438/%D8%AA%D9%88%D9%81%D9%8A-%D8%B9%D9%86-%D8%A3%D8%AE%D8%AA-%D8%B4%D9%82%D9%8A%D9%82%D8%A9-%D9%88%D8%A3%D8%AE%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%A8</a></li><li><b>إسلام ويب — مقال: موانع الإرث</b> — <a href="https://www.islamweb.net/ar/article/151341/%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%A7%D9%84%D8%A5%D8%B1%D8%AB" target="_blank" rel="noopener">https://www.islamweb.net/ar/article/151341/%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%A7%D9%84%D8%A5%D8%B1%D8%AB</a></li><li><b>إسلام ويب — مقال: الحقوق المتعلقة بالتركة</b> — <a href="https://www.islamweb.net/ar/article/11142/%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D8%A9" target="_blank" rel="noopener">https://www.islamweb.net/ar/article/11142/%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D8%A9</a></li><li><b>الإسلام سؤال وجواب — ميراث الجد مع الإخوة (رقم 240582)</b> — <a href="https://islamqa.info/ar/answers/240582" target="_blank" rel="noopener">https://islamqa.info/ar/answers/240582</a></li><li><b>الإسلام سؤال وجواب — سبب اختلاف الصحابة في المسألة المشتركة (رقم 496015)</b> — <a href="https://islamqa.info/ar/answers/496015" target="_blank" rel="noopener">https://islamqa.info/ar/answers/496015</a></li><li><b>صحيح مسلم — كتاب الفرائض، باب ألحقوا الفرائض بأهلها</b> — <a href="https://www.islamweb.net/ar/library/content/1/3100/%D8%A8%D8%A7%D8%A8-%D8%A3%D9%84%D8%AD%D9%82%D9%88%D8%A7-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A8%D8%A3%D9%87%D9%84%D9%87%D8%A7-%D9%81%D9%85%D8%A7-%D8%A8%D9%82%D9%8A-%D9%81%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%B1%D8%AC%D9%84-%D8%B0%D9%83%D8%B1" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/1/3100/%D8%A8%D8%A7%D8%A8-%D8%A3%D9%84%D8%AD%D9%82%D9%88%D8%A7-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A8%D8%A3%D9%87%D9%84%D9%87%D8%A7-%D9%81%D9%85%D8%A7-%D8%A8%D9%82%D9%8A-%D9%81%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%B1%D8%AC%D9%84-%D8%B0%D9%83%D8%B1</a></li><li><b>نهاية المحتاج — الرملي، فصل في حكم الجد مع الإخوة</b> — <a href="https://www.islamweb.net/ar/library/content/25/5472/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9" target="_blank" rel="noopener">https://www.islamweb.net/ar/library/content/25/5472/%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AC%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A9</a></li><li><b>القرآن الكريم — سورة النساء (الآيات ١١، ١٢، ١٧٦)</b> — <a href="https://quran.com/4/11" target="_blank" rel="noopener">https://quran.com/4/11</a></li><li><b>بحوث فقه المواريث والوصايا — المطلب الثالث: أحوال الجد (ص ١٣، ٤٥، ٤٦، ٤٧) — صورة من كتاب جاسر</b> — صورة من كتاب عند جاسر</li><li><b>قانون الميراث المصري رقم ٧٧ لسنة ١٩٤٣ — المواد ٩، ٢١ (كما نقلهما الكتاب)</b> — صورة من كتاب عند جاسر</li></ul></div>
+      <div class="note" style="margin-top:18px">تنبيه أخير: الموقع اجتهاد تعليمي في عرض قواعد الفرائض، وما بيُنسب فيه لحكم شرعي إلا ما هو منقول من مصدر مذكور. والله أعلم، والفتوى للمفتي والحكم للمحكمة.</div>
+    </section>
+  </main>
+</div>
+<footer>
+  <div class="row">
+    <div><h4>مِراث دنيا</h4><p>دليل عربي لعلم الفرائض، من مصادر معتمدة، مع مسائل محلولة بالحركة.</p></div>
+    <div><h4>المذهب</h4><p>الشرح على مذهب الجمهور، مع ذكر الخلاف بين المذاهب في مواضعه، والتطبيق العملي على القانون المصري ٧٧ لسنة ١٩٤٣.</p></div>
+    <div><h4>تنبيه</h4><p>محتوى تعليمي، وليس فتوى. الفتوى النهائية للمفتي، والحكم للمحكمة المختصة.</p></div>
+  </div>
+</footer>
+<script>/* محرك حساب الفرائض — قواعد الجمهور كما هي مشروحة في الموقع */
+(function(global){
+  const KEYS=['husband','wife','father','mother','grandfather','gm_maternal','gm_paternal',
+    'son','grandson','daughter','granddaughter','full_brother','full_sister',
+    'paternal_brother','paternal_sister','maternal_brother','maternal_sister'];
+  const NAME={
+    husband:'الزوج', wife:'الزوجة', father:'الأب', mother:'الأم', grandfather:'الجد (أبو الأب)',
+    gm_maternal:'الجدة (أم الأم)', gm_paternal:'الجدة (أم الأب)', gm:'الجدة',
+    son:'الابن', grandson:'ابن الابن', daughter:'البنت', granddaughter:'بنت الابن',
+    full_brother:'الأخ الشقيق', full_sister:'الأخت الشقيقة', paternal_brother:'الأخ لأب',
+    paternal_sister:'الأخت لأب', maternal_brother:'الأخ لأم', maternal_sister:'الأخت لأم',
+    maternal:'الإخوة لأم', father_group:'الأب', wife_group:'الزوجات'
+  };
+  const PLURAL={wife:'الزوجات', son:'الأبناء', daughter:'البنات', grandson:'أبناء الابن',
+    granddaughter:'بنات الابن', full_brother:'الإخوة الأشقاء', full_sister:'الأخوات الشقيقات',
+    paternal_brother:'الإخوة لأب', paternal_sister:'الأخوات لأب', maternal_brother:'الإخوة لأم',
+    maternal_sister:'الأخوات لأم', gm_maternal:'الجدات', gm_paternal:'الجدات', maternal:'الإخوة لأم'};
+
+  // ---- كسور ----
+  const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+  function fr(n,d){ if(d<0){n=-n;d=-d;} const g=gcd(n,d)||1; return [n/g,d/g]; }
+  const add=(a,b)=>fr(a[0]*b[1]+b[0]*a[1], a[1]*b[1]);
+  const sub=(a,b)=>fr(a[0]*b[1]-b[0]*a[1], a[1]*b[1]);
+  const mul=(a,b)=>fr(a[0]*b[0], a[1]*b[1]);
+  const div=(a,b)=>fr(a[0]*b[1], a[1]*b[0]);
+  const eq=(a,b)=>a[0]*b[1]===b[0]*a[1];
+  const cmp=(a,b)=>{const x=a[0]*b[1], y=b[0]*a[1]; return x<y?-1:x>y?1:0;};
+  const lcm=(a,b)=>Math.abs(a*b)/(gcd(a,b)||1);
+  const Z=[0,1], ONE=[1,1];
+
+  function solve(input){
+    const c={}; KEYS.forEach(k=>c[k]=Math.max(0,parseInt(input[k]||0,10)||0));
+    const out={items:[],excluded:[],notes:[],unsupported:false};
+    let son=c.son,gson=c.grandson,daugh=c.daughter,gdaugh=c.granddaughter;
+    let father=c.father,mother=c.mother,gf=c.grandfather;
+    let fb=c.full_brother,fs=c.full_sister,pb=c.paternal_brother,ps=c.paternal_sister;
+    let mb=c.maternal_brother,ms=c.maternal_sister;
+    const hus=c.husband,wives=c.wife; let gmm=c.gm_maternal,gmp=c.gm_paternal;
+    const hasDesc=!!(son||gson||daugh||gdaugh);
+
+    if(gf && !father && (fb||fs||pb||ps)) out.unsupported='jadd';
+
+    if(son){ if(gson){out.excluded.push(['ابن الابن','محجوب بالابن']); gson=0;} if(gdaugh){out.excluded.push(['بنت الابن','محجوبة بالابن']); gdaugh=0;} }
+    if(father && gf){ out.excluded.push(['الجد (أبو الأب)','محجوب بالأب']); gf=0; }
+    if(mother){ if(gmm){out.excluded.push(['الجدة (أم الأم)','محجوبة بالأم']); gmm=0;} if(gmp){out.excluded.push(['الجدة (أم الأب)','محجوبة بالأم']); gmp=0;} }
+    if(father && gmp){ out.excluded.push(['الجدة (أم الأب)','محجوبة بالأب']); gmp=0; }
+    if(son||gson||father){
+      const why = son?'محجوب بالابن':(gson?'محجوب بابن الابن':'محجوب بالأب');
+      [['full_brother',fb],['full_sister',fs],['paternal_brother',pb],['paternal_sister',ps]].forEach(([k,v])=>{
+        if(v){ out.excluded.push([NAME[k],why]); } });
+      fb=fs=pb=ps=0;
+    }
+    if(hasDesc||father||gf){
+      const why = hasDesc?'محجوب بالفرع الوارث':(father?'محجوب بالأب':'محجوب بالجد');
+      [['maternal_brother',mb],['maternal_sister',ms]].forEach(([k,v])=>{ if(v) out.excluded.push([NAME[k],why]); });
+      mb=ms=0;
+    }
+    if(fb && pb){ out.excluded.push([NAME.paternal_brother,'محجوب بالأخ الشقيق']); pb=0; }
+    if(fb && ps){ out.excluded.push([NAME.paternal_sister,'محجوبة بالأخ الشقيق']); ps=0; }
+    if(gdaugh && daugh>=2 && !gson){ out.excluded.push([NAME.granddaughter,'محجوبة باستغراق البنتين للثلثين']); gdaugh=0; }
+
+    const sibCount=fb+fs+pb+ps+mb+ms;
+    const F={}; // فروض
+    const put=(k,f)=>{ F[k]=f; };
+    if(hus) put('husband', hasDesc?fr(1,4):fr(1,2));
+    if(wives) put('wife', hasDesc?fr(1,8):fr(1,4));
+    if(mother) put('mother', (hasDesc||sibCount>=2)?fr(1,6):fr(1,3));
+    if(father) put('father', (son||gson)?fr(1,6):(daugh||gdaugh?fr(1,6):Z));
+    if(gf && !father) put('grandfather', (son||gson)?Z:(daugh||gdaugh?fr(1,6):Z));
+    if(gmm||gmp) put('gm', fr(1,6));
+    if(daugh && !son) put('daughter', daugh===1?fr(1,2):fr(2,3));
+    if(gdaugh && !son){
+      if(!gson){ if(daugh===0) put('granddaughter', gdaugh===1?fr(1,2):fr(2,3)); else if(daugh===1) put('granddaughter', fr(1,6)); }
+    }
+    if(fs && !fb){
+      if(daugh||gdaugh) put('full_sister',Z); else put('full_sister', fs===1?fr(1,2):fr(2,3));
+    }
+    if(ps && !pb){
+      if(daugh||gdaugh) put('paternal_sister',Z);
+      else if(fs===1) put('paternal_sister',fr(1,6));
+      else if(fs>=2){ out.excluded.push([NAME.paternal_sister,'محجوبة باستغراق الثلثين']); }
+      else put('paternal_sister', ps===1?fr(1,2):fr(2,3));
+    }
+    if(mb||ms) put('maternal', (mb+ms)===1?fr(1,6):fr(1,3));
+
+    // العمريتان
+    if(mother && father && !hasDesc && sibCount===0 && (hus||wives) && !gf){
+      const sp = hus?F.husband:(wives?F.wife:Z);
+      F.mother = div(sub(ONE,sp), fr(3,1));
+      out.notes.push('المسألة من العمريتين (الغراوين): الأم تأخذ ثلث الباقي بعد فرض الزوج/الزوجة.');
+    }
+    const fardSum=Object.keys(F).reduce((s,k)=>add(s,F[k]),Z);
+    const aslFard = Object.keys(F).filter(k=>F[k][0]>0).reduce((l,k)=>lcm(l,F[k][1]),1);
+
+    // العصبة
+    const totalF = fardSum;
+    let resid = sub(ONE,totalF);
+    let asabah=[];
+    if(cmp(resid,Z)>0){
+      if(son) asabah=[['son',2]].concat(daugh?[['daughter',1]]:[]);
+      else if(gson) asabah=[['grandson',2]].concat(gdaugh?[['granddaughter',1]]:[]);
+      else if(father) asabah=[['father',1]];
+      else if(gf) asabah=[['grandfather',1]];
+      else if(fb) asabah=[['full_brother',2]].concat(fs?[['full_sister',1]]:[]);
+      else if(fs && (daugh||gdaugh)) asabah=[['full_sister',1]];
+      else if(pb) asabah=[['paternal_brother',2]].concat(ps?[['paternal_sister',1]]:[]);
+      else if(ps && (daugh||gdaugh)) asabah=[['paternal_sister',1]];
+    }
+    const share={}; Object.keys(F).forEach(k=>share[k]=F[k]);
+    if(asabah.length){
+      const w=asabah.reduce((s,x)=>s+x[1],0);
+      asabah.forEach(([k,wt])=>{ share[k]=add(share[k]||Z, mul(resid, fr(wt,w))); });
+    }
+    // الرد
+    let radd=false;
+    if(!asabah.length && cmp(fardSum,ONE)<0){
+      const recip=Object.keys(share).filter(k=>k!=='husband'&&k!=='wife'&&share[k][0]>0);
+      const base=recip.reduce((s,k)=>add(s,share[k]),Z);
+      if(recip.length && base[0]>0){
+        const extra=sub(ONE,fardSum);
+        recip.forEach(k=>{ share[k]=add(share[k], mul(extra, div(share[k],base))); });
+        radd=true;
+      }
+    }
+    const total=Object.keys(share).reduce((s,k)=>add(s,share[k]),Z);
+    const awl = cmp(total,ONE)>0;
+    let den=1; Object.keys(share).forEach(k=>{ if(share[k][0]>0) den=lcm(den,share[k][1]); });
+    let final = den===0?1: Math.round(total[0]*den/total[1]);
+    const hasFard = Object.keys(F).some(k=>F[k][0]>0);
+    let asl = hasFard ? aslFard : final;
+    if(asl<1) asl=1;
+
+    // بناء العناصر
+    const items=[];
+    const order=['husband','wife','father','mother','grandfather','gm','son','grandson','daughter','granddaughter',
+                 'full_brother','full_sister','paternal_brother','paternal_sister','maternal'];
+    const counts={husband:hus,wife:wives,father:father,mother:mother,grandfather:gf,gm:gmm+gmp,
+      son:son,grandson:gson,daughter:daugh,granddaughter:gdaugh,
+      full_brother:fb,full_sister:fs,paternal_brother:pb,paternal_sister:ps,maternal:mb+ms};
+    order.forEach(k=>{
+      const cnt=counts[k]||0; if(!cnt) return;
+      const f=share[k]||Z;
+      let label = cnt>1 ? (PLURAL[k]||NAME[k]) : NAME[k];
+      let kind = 'فرضًا';
+      if(k==='maternal') kind='فرضًا';
+      if(f[0]===0) kind='لا شيء';
+      else if(asabah.some(x=>x[0]===k)) kind = (F[k]&&F[k][0]>0)?'فرضًا وتعصيبًا':'تعصيبًا';
+      else if(k==='full_sister'&&(daugh||gdaugh)) kind='تعصيبًا مع الغير';
+      else if(k==='paternal_sister'&&(daugh||gdaugh)) kind='تعصيبًا مع الغير';
+      if(radd && f[0]>0) kind = kind.indexOf('فرضًا')===0 ? 'فرضًا وردًّا' : kind;
+      if(k==='mother' && out.notes.length) kind='فرضًا (ثلث الباقي)';
+      if(k==='granddaughter' && daugh===1) kind='فرضًا (تكملة الثلثين)';
+      if(k==='paternal_sister' && fs===1) kind='فرضًا (تكملة الثلثين)';
+      items.push({key:k,label:label,count:cnt,frac:f,kind:kind,zero:f[0]===0});
+    });
+    // محجوبون/لا شيء
+    items.forEach(it=>{
+      if(it.zero && !out.excluded.some(e=>e[0]===it.label))
+        out.excluded.push([it.label, (it.key==='full_sister'||it.key==='paternal_sister')?'لا شيء لها بعد استغراق الفروض':'لا شيء له']);
+    });
+    out.items=items; out.asl=asl; out.final=final; out.awl=awl; out.radd=radd;
+    out.total=total; out.raddNote=radd; out.fardSum=fardSum;
+    return out;
+  }
+
+  global.MirathEngine={solve:solve, NAME:NAME, PLURAL:PLURAL, fr:fr, gcd:gcd};
+})(window);
+</script>
+<script>window.MIRATH={problems:[{"id": "p01", "tag": "الزوج والزوجة", "title": "زوج وأخ شقيق", "intro": "توفيت امرأة عن زوج وأخ شقيق، ولا ولد ولا والد.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "full_brother", "label": "الأخ الشقيق", "count": 1, "frac": [1, 2], "kind": "تعصيبًا", "zero": false}], "why": "الزوج له النصف لعدم الفرع الوارث، والأخ الشقيق عصبة يأخذ الباقي.", "src": ["rawdah", "mubdi"], "asl": 2, "final": 2, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p02", "tag": "الزوج والزوجة", "title": "زوجة وابن", "intro": "توفي رجل عن زوجة وابن.", "heirs": [{"key": "wife", "label": "الزوجة", "count": 1, "frac": [1, 8], "kind": "فرضًا", "zero": false}, {"key": "son", "label": "الابن", "count": 1, "frac": [7, 8], "kind": "تعصيبًا", "zero": false}], "why": "الزوجة لها الثمن لوجود الفرع الوارث، والابن عصبة يأخذ الباقي.", "src": ["rawdah", "fatwa_furud"], "asl": 8, "final": 8, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p03", "tag": "الزوج والزوجة", "title": "أربع زوجات وابن وبنت", "intro": "توفي رجل عن أربع زوجات وابن وبنت.", "heirs": [{"key": "wife", "label": "الزوجات", "count": 4, "frac": [1, 8], "kind": "فرضًا", "zero": false}, {"key": "son", "label": "الابن", "count": 1, "frac": [7, 12], "kind": "تعصيبًا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [7, 24], "kind": "تعصيبًا", "zero": false}], "why": "الزوجات يشتركن في الثمن، والباقي بين الابن والبنت للذكر مثل حظ الأنثيين.", "src": ["mubdi", "rawdah"], "asl": 8, "final": 24, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p04", "tag": "الزوج والزوجة", "title": "زوج وأم وأب — العُمَريّة الأولى", "intro": "توفيت امرأة عن زوج وأم وأب.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "father", "label": "الأب", "count": 1, "frac": [1, 3], "kind": "تعصيبًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا (ثلث الباقي)", "zero": false}], "why": "الزوج النصف، والأم ثلث الباقي بعد فرض الزوج، والباقي للأب تعصيبًا. وهي إحدى المسألتين العُمَريّتين (الغراوين).", "src": ["fatwa_umariyyatan"], "asl": 6, "final": 6, "awl": false, "radd": false, "notes": ["المسألة من العمريتين (الغراوين): الأم تأخذ ثلث الباقي بعد فرض الزوج/الزوجة."], "excluded": []}, {"id": "p05", "tag": "الزوج والزوجة", "title": "زوجة وأم وأب — العُمَريّة الثانية", "intro": "توفي رجل عن زوجة وأم وأب.", "heirs": [{"key": "wife", "label": "الزوجة", "count": 1, "frac": [1, 4], "kind": "فرضًا", "zero": false}, {"key": "father", "label": "الأب", "count": 1, "frac": [1, 2], "kind": "تعصيبًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 4], "kind": "فرضًا (ثلث الباقي)", "zero": false}], "why": "الزوجة الربع، والأم ثلث الباقي، والباقي للأب. وهي المسألة العُمَريّة الثانية.", "src": ["fatwa_umariyyatan"], "asl": 4, "final": 4, "awl": false, "radd": false, "notes": ["المسألة من العمريتين (الغراوين): الأم تأخذ ثلث الباقي بعد فرض الزوج/الزوجة."], "excluded": []}, {"id": "p06", "tag": "الزوج والزوجة", "title": "زوج وبنت", "intro": "توفيت امرأة عن زوج وبنت.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 4], "kind": "فرضًا وردًّا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [3, 4], "kind": "فرضًا وردًّا", "zero": false}], "why": "الزوج الربع لوجود الفرع الوارث، والبنت النصف، والباقي يُرد على البنت وحدها لأن الزوج لا يُرد عليه.", "src": ["hawy_radd", "mubdi"], "asl": 4, "final": 4, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p07", "tag": "الأب والأم", "title": "أب وبنت", "intro": "توفي رجل عن أب وبنت.", "heirs": [{"key": "father", "label": "الأب", "count": 1, "frac": [1, 2], "kind": "فرضًا وتعصيبًا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}], "why": "البنت النصف فرضًا، والأب السدس فرضًا والباقي تعصيبًا. وهذا ما نصت عليه المادة ٢١ من قانون المواريث المصري في الجد مع البنت، والأب أولى.", "src": ["rawdah", "law77"], "asl": 6, "final": 2, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p08", "tag": "الأب والأم", "title": "أب وابن", "intro": "توفي رجل عن أب وابن.", "heirs": [{"key": "father", "label": "الأب", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "son", "label": "الابن", "count": 1, "frac": [5, 6], "kind": "تعصيبًا", "zero": false}], "why": "الأب السدس فرضًا لوجود الفرع الوارث المذكر، والابن الباقي تعصيبًا.", "src": ["rawdah", "mubdi"], "asl": 6, "final": 6, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p09", "tag": "الأب والأم", "title": "زوج وأم وأخوان لأم", "intro": "توفيت امرأة عن زوج وأم وأخوين لأم.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "maternal", "label": "الإخوة لأم", "count": 2, "frac": [1, 3], "kind": "فرضًا", "zero": false}], "why": "للزوج النصف، وللأم السدس لوجود عدد من الإخوة، وللأخوين لأم الثلث يشتركان فيه بالتساوي، والذكر كالأنثى في ولد الأم.", "src": ["mubdi", "fatwa_furud", "quran4"], "asl": 6, "final": 6, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p10", "tag": "الأب والأم", "title": "أم وجدة وابن", "intro": "توفي رجل عن أم وجدة (أم الأم) وابن.", "heirs": [{"key": "mother", "label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "son", "label": "الابن", "count": 1, "frac": [5, 6], "kind": "تعصيبًا", "zero": false}], "why": "الجدة محجوبة بالأم، فالأم لها السدس لوجود الفرع، والابن الباقي.", "src": ["hajb", "fatwa_jaddah"], "asl": 6, "final": 6, "awl": false, "radd": false, "notes": [], "excluded": [["الجدة (أم الأم)", "محجوبة بالأم"]]}, {"id": "p11", "tag": "الأب والأم", "title": "أب وجدة وبنت", "intro": "توفي رجل عن أب وجدة (أم الأب) وبنت.", "heirs": [{"key": "father", "label": "الأب", "count": 1, "frac": [1, 2], "kind": "فرضًا وتعصيبًا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}], "why": "الجدة من جهة الأب محجوبة بالأب، والبنت النصف، والأب السدس والباقي تعصيبًا.", "src": ["hajb", "rawdah"], "asl": 6, "final": 2, "awl": false, "radd": false, "notes": [], "excluded": [["الجدة (أم الأب)", "محجوبة بالأب"]]}, {"id": "p12", "tag": "البنات", "title": "ثلاث بنات", "intro": "توفي رجل عن ثلاث بنات، ولا وارث غيرهن.", "heirs": [{"key": "daughter", "label": "البنات", "count": 3, "frac": [1, 1], "kind": "فرضًا وردًّا", "zero": false}], "why": "للثلاث الثلثان فرضًا، والباقي يُرد عليهن عند عدم العصبة، فيقتسمن المال كله بالتساوي.", "src": ["mubdi", "fatwa_furud"], "asl": 3, "final": 1, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p13", "tag": "البنات", "title": "بنت وبنت ابن وأم", "intro": "توفي رجل عن بنت وبنت ابن وأم.", "heirs": [{"key": "mother", "label": "الأم", "count": 1, "frac": [1, 5], "kind": "فرضًا وردًّا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [3, 5], "kind": "فرضًا وردًّا", "zero": false}, {"key": "granddaughter", "label": "بنت الابن", "count": 1, "frac": [1, 5], "kind": "فرضًا (تكملة الثلثين)", "zero": false}], "why": "البنت النصف، وبنت الابن السدس تكملة الثلثين، والأم السدس، والباقي يُرد عليهم بنسبة فروضهم.", "src": ["mubdi", "fatwa_ukht"], "asl": 6, "final": 5, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p14", "tag": "البنات", "title": "بنتان وبنت ابن", "intro": "توفي رجل عن بنتين وبنت ابن.", "heirs": [{"key": "daughter", "label": "البنات", "count": 2, "frac": [1, 1], "kind": "فرضًا وردًّا", "zero": false}], "why": "البنتان استغرقتا الثلثين، فسقطت بنت الابن إلا أن يكون معها ابن ابن يعصبها.", "src": ["mubdi"], "asl": 3, "final": 1, "awl": false, "radd": true, "notes": [], "excluded": [["بنت الابن", "محجوبة باستغراق البنتين للثلثين"]]}, {"id": "p15", "tag": "البنات", "title": "بنت وابن", "intro": "توفي رجل عن بنت وابن.", "heirs": [{"key": "son", "label": "الابن", "count": 1, "frac": [2, 3], "kind": "تعصيبًا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [1, 3], "kind": "تعصيبًا", "zero": false}], "why": "البنت مع الابن عصبة بالغير، والمال بينهما للذكر مثل حظ الأنثيين.", "src": ["rawdah", "quran4"], "asl": 3, "final": 3, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p16", "tag": "البنات", "title": "بنت وبنت ابن وابن ابن", "intro": "توفي رجل عن بنت وبنت ابن وابن ابن.", "heirs": [{"key": "grandson", "label": "ابن الابن", "count": 1, "frac": [1, 3], "kind": "تعصيبًا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "granddaughter", "label": "بنت الابن", "count": 1, "frac": [1, 6], "kind": "فرضًا (تكملة الثلثين)", "zero": false}], "why": "البنت النصف، والباقي بين ابن الابن وبنت الابن للذكر مثل حظ الأنثيين.", "src": ["mubdi", "rawdah"], "asl": 2, "final": 6, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p17", "tag": "البنات", "title": "بنت وابن ابن", "intro": "توفي رجل عن بنت وابن ابن.", "heirs": [{"key": "grandson", "label": "ابن الابن", "count": 1, "frac": [1, 2], "kind": "تعصيبًا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}], "why": "البنت النصف، وابن الابن عصبة يأخذ الباقي.", "src": ["mubdi"], "asl": 2, "final": 2, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p18", "tag": "الإخوة والأخوات", "title": "أخت شقيقة وأخت لأب", "intro": "توفيت امرأة عن أخت شقيقة وأخت لأب.", "heirs": [{"key": "full_sister", "label": "الأخت الشقيقة", "count": 1, "frac": [3, 4], "kind": "فرضًا وردًّا", "zero": false}, {"key": "paternal_sister", "label": "الأخت لأب", "count": 1, "frac": [1, 4], "kind": "فرضًا (تكملة الثلثين)", "zero": false}], "why": "للشقيقة النصف، وللأخت لأب السدس تكملة الثلثين، والباقي يُرد عليهما، فتصح من أربعة: للشقيقة ثلاثة وللأخت لأب واحد.", "src": ["fatwa_ukht"], "asl": 6, "final": 4, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p19", "tag": "الإخوة والأخوات", "title": "أختان شقيقتان وأم", "intro": "توفيت امرأة عن أختين شقيقتين وأم.", "heirs": [{"key": "mother", "label": "الأم", "count": 1, "frac": [1, 5], "kind": "فرضًا وردًّا", "zero": false}, {"key": "full_sister", "label": "الأخوات الشقيقات", "count": 2, "frac": [4, 5], "kind": "فرضًا وردًّا", "zero": false}], "why": "للأختين الثلثان، وللأم السدس، والباقي يُرد عليهما بنسبة فروضهما.", "src": ["hawy_radd"], "asl": 6, "final": 5, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p20", "tag": "الإخوة والأخوات", "title": "أخ شقيق وأخت شقيقة", "intro": "توفي رجل عن أخ شقيق وأخت شقيقة.", "heirs": [{"key": "full_brother", "label": "الأخ الشقيق", "count": 1, "frac": [2, 3], "kind": "تعصيبًا", "zero": false}, {"key": "full_sister", "label": "الأخت الشقيقة", "count": 1, "frac": [1, 3], "kind": "تعصيبًا", "zero": false}], "why": "الإخوة الأشقاء عصبة، للذكر مثل حظ الأنثيين.", "src": ["rawdah", "quran4"], "asl": 3, "final": 3, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p21", "tag": "الإخوة والأخوات", "title": "بنت وأخت شقيقة", "intro": "توفيت امرأة عن بنت وأخت شقيقة.", "heirs": [{"key": "daughter", "label": "البنت", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخت الشقيقة", "count": 1, "frac": [1, 2], "kind": "تعصيبًا", "zero": false}], "why": "البنت النصف فرضًا، والأخت الشقيقة عصبة مع الغير (مع البنت) تأخذ الباقي.", "src": ["rawdah"], "asl": 2, "final": 2, "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p22", "tag": "الإخوة والأخوات", "title": "المسألة المشتركة (الحمارية)", "intro": "توفيت امرأة عن زوج وأم وأخوين لأم وأخ شقيق.", "manual": [["husband", 9, 18, "فرضًا"], ["mother", 3, 18, "فرضًا"], ["maternal", 4, 18, "فرضًا"], ["full_brother", 2, 18, "شريك في الثلث"]], "asl": 18, "final": 18, "why": "الزوج النصف، والأم السدس، والإخوة لأم الثلث. فلم يبق للأخ الشقيق شيء. والمسألة خلافية: مذهب مالك والشافعي (وهو المختار هنا) أن الأشقاء يشاركون الإخوة لأم في الثلث بالتساوي، ومذهب أحمد وابن مسعود أن الشقيق يسقط ولا شيء له. سميت «الحمارية» و«المشتركة».", "src": ["mubdi", "mushtaraka", "islamqa_mushtaraka"], "heirs": [{"label": "الزوج", "count": 1, "frac": [9, 18], "kind": "فرضًا", "zero": false}, {"label": "الأم", "count": 1, "frac": [3, 18], "kind": "فرضًا", "zero": false}, {"label": "الإخوة لأم", "count": 1, "frac": [4, 18], "kind": "فرضًا", "zero": false}, {"label": "الأخ الشقيق", "count": 1, "frac": [2, 18], "kind": "شريك في الثلث", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p23", "tag": "الإخوة والأخوات", "title": "زوج وبنتان وأم وأخت شقيقة", "intro": "توفيت امرأة عن زوج وبنتين وأم وأخت شقيقة.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 4], "kind": "فرضًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "daughter", "label": "البنات", "count": 2, "frac": [2, 3], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخت الشقيقة", "count": 1, "frac": [0, 1], "kind": "لا شيء", "zero": true}], "why": "للزوج الربع، وللبنتين الثلثان، وللأم السدس، فاستغرقت الفروض التركة وعالت المسألة، وسقطت الأخت الشقيقة لعدم بقاء شيء تعصبه.", "src": ["rawdah", "mubdi"], "asl": 12, "final": 13, "awl": true, "radd": false, "notes": [], "excluded": [["الأخت الشقيقة", "لا شيء لها بعد استغراق الفروض"]]}, {"id": "p24", "tag": "الحجب", "title": "ابن وجد", "intro": "توفي رجل عن ابن وجد (أب الأب).", "heirs": [{"key": "grandfather", "label": "الجد (أبو الأب)", "count": 1, "frac": [0, 1], "kind": "لا شيء", "zero": true}, {"key": "son", "label": "الابن", "count": 1, "frac": [1, 1], "kind": "تعصيبًا", "zero": false}], "why": "الابن عصبة أقرب من الجد، فيأخذ المال كله، ولا شيء للجد. والجد لا يرث مع الأب أصلًا، ومع الابن لا يبقى له شيء.", "src": ["hajb", "rawdah"], "asl": 1, "final": 1, "awl": false, "radd": false, "notes": [], "excluded": [["الجد (أبو الأب)", "لا شيء له"]]}, {"id": "p25", "tag": "الحجب", "title": "ابن ابن وأخ شقيق", "intro": "توفي رجل عن ابن ابن وأخ شقيق.", "heirs": [{"key": "grandson", "label": "ابن الابن", "count": 1, "frac": [1, 1], "kind": "تعصيبًا", "zero": false}], "why": "ابن الابن فرع وارث، فيحجب الأخ الشقيق حجب حرمان.", "src": ["hajb"], "asl": 1, "final": 1, "awl": false, "radd": false, "notes": [], "excluded": [["الأخ الشقيق", "محجوب بابن الابن"]]}, {"id": "p26", "tag": "الحجب", "title": "أب وجدة من جهة الأب", "intro": "توفي رجل عن أب وجدته أم أبيه.", "heirs": [{"key": "father", "label": "الأب", "count": 1, "frac": [1, 1], "kind": "تعصيبًا", "zero": false}], "why": "الجدة المدلية بوارث لا ترث معه؛ فأم الأب محجوبة بالأب.", "src": ["hajb", "fatwa_jaddah"], "asl": 1, "final": 1, "awl": false, "radd": false, "notes": [], "excluded": [["الجدة (أم الأب)", "محجوبة بالأب"]]}, {"id": "p27", "tag": "الحجب", "title": "أم وجدة من جهة الأم", "intro": "توفي رجل عن أم وجدته أم أمه.", "heirs": [{"key": "mother", "label": "الأم", "count": 1, "frac": [1, 1], "kind": "فرضًا وردًّا", "zero": false}], "why": "كل جدة تسقط بالأم، لأن الأم أولى بالولادة المباشرة.", "src": ["hajb", "fatwa_jaddah"], "asl": 3, "final": 1, "awl": false, "radd": true, "notes": [], "excluded": [["الجدة (أم الأم)", "محجوبة بالأم"]]}, {"id": "p28", "tag": "العول", "title": "زوج وأختان شقيقتان — عول ٦ إلى ٧", "intro": "توفيت امرأة عن زوج وأختين شقيقتين.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخوات الشقيقات", "count": 2, "frac": [2, 3], "kind": "فرضًا", "zero": false}], "why": "الزوج النصف، وللأختين الثلثان، فأصل المسألة ستة وتعول إلى سبعة.", "src": ["ikhtiyar", "mughni_awl"], "asl": 6, "final": 7, "awl": true, "radd": false, "notes": [], "excluded": []}, {"id": "p29", "tag": "العول", "title": "زوج وأم وأخت شقيقة — أول مسألة عالت", "intro": "توفيت امرأة عن زوج وأم وأخت شقيقة.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 3], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخت الشقيقة", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}], "why": "الزوج النصف، والأم الثلث، والشقيقة النصف، فأصلها ستة وتعول إلى ثمانية. وهي أول مسألة عالت في الإسلام، وقعت في خلافة عمر رضي الله عنه.", "src": ["ikhtiyar"], "asl": 6, "final": 8, "awl": true, "radd": false, "notes": [], "excluded": []}, {"id": "p30", "tag": "العول", "title": "زوج وأم وثلاث أخوات متفرقات — عول ٦ إلى ٩", "intro": "توفيت امرأة عن زوج وأم وأخت لأم وأخت شقيقة وأخت لأب.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخت الشقيقة", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "paternal_sister", "label": "الأخت لأب", "count": 1, "frac": [1, 6], "kind": "فرضًا (تكملة الثلثين)", "zero": false}, {"key": "maternal", "label": "الإخوة لأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}], "why": "الزوج النصف، والأم السدس لعدد الإخوة، وللأخت لأم السدس، وللشقيقة النصف، وللأخت لأب السدس تكملة الثلثين، فأصلها ستة وتعول إلى تسعة.", "src": ["ikhtiyar"], "asl": 6, "final": 9, "awl": true, "radd": false, "notes": [], "excluded": []}, {"id": "p31", "tag": "العول", "title": "أم الفروخ — عول ٦ إلى ١٠", "intro": "توفيت امرأة عن زوج وأم وأختين لأم وأختين شقيقتين.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 2], "kind": "فرضًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخوات الشقيقات", "count": 2, "frac": [2, 3], "kind": "فرضًا", "zero": false}, {"key": "maternal", "label": "الإخوة لأم", "count": 2, "frac": [1, 3], "kind": "فرضًا", "zero": false}], "why": "الزوج النصف، والأم السدس، وللأختين لأم الثلث، وللأختين الشقيقتين الثلثان، فأصلها ستة وتعول إلى عشرة. وتسمى «أم الفروخ» لأنها أكثر مسائل العول.", "src": ["ikhtiyar"], "asl": 6, "final": 10, "awl": true, "radd": false, "notes": [], "excluded": []}, {"id": "p32", "tag": "العول", "title": "زوجة وجدة وأختان شقيقتان — عول ١٢ إلى ١٣", "intro": "توفيت امرأة عن زوجة وجدة وأختين شقيقتين.", "heirs": [{"key": "wife", "label": "الزوجة", "count": 1, "frac": [1, 4], "kind": "فرضًا", "zero": false}, {"key": "gm", "label": "الجدة", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخوات الشقيقات", "count": 2, "frac": [2, 3], "kind": "فرضًا", "zero": false}], "why": "للزوجة الربع، وللجدة السدس، وللأختين الثلثان، فأصلها اثنا عشر وتعول إلى ثلاثة عشر.", "src": ["ikhtiyar"], "asl": 12, "final": 13, "awl": true, "radd": false, "notes": [], "excluded": []}, {"id": "p33", "tag": "العول", "title": "زوجة وأختان لأم وأختان شقيقتان — عول ١٢ إلى ١٥", "intro": "توفيت امرأة عن زوجة وأختين لأم وأختين شقيقتين.", "heirs": [{"key": "wife", "label": "الزوجة", "count": 1, "frac": [1, 4], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخوات الشقيقات", "count": 2, "frac": [2, 3], "kind": "فرضًا", "zero": false}, {"key": "maternal", "label": "الإخوة لأم", "count": 2, "frac": [1, 3], "kind": "فرضًا", "zero": false}], "why": "للزوجة الربع، وللأختين لأم الثلث، وللأختين الشقيقتين الثلثان، فأصلها اثنا عشر وتعول إلى خمسة عشر.", "src": ["ikhtiyar"], "asl": 12, "final": 15, "awl": true, "radd": false, "notes": [], "excluded": []}, {"id": "p34", "tag": "العول", "title": "زوجة وأم وأختان لأم وأختان شقيقتان — عول ١٢ إلى ١٧", "intro": "توفيت امرأة عن زوجة وأم وأختين لأم وأختين شقيقتين.", "heirs": [{"key": "wife", "label": "الزوجة", "count": 1, "frac": [1, 4], "kind": "فرضًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "full_sister", "label": "الأخوات الشقيقات", "count": 2, "frac": [2, 3], "kind": "فرضًا", "zero": false}, {"key": "maternal", "label": "الإخوة لأم", "count": 2, "frac": [1, 3], "kind": "فرضًا", "zero": false}], "why": "للزوجة الربع، وللأم السدس، وللأختين لأم الثلث، وللأختين الشقيقتين الثلثان، فأصلها اثنا عشر وتعول إلى سبعة عشر.", "src": ["ikhtiyar"], "asl": 12, "final": 17, "awl": true, "radd": false, "notes": [], "excluded": []}, {"id": "p35", "tag": "العول", "title": "المنبرية — عول ٢٤ إلى ٢٧", "intro": "توفي رجل عن زوجة وأبوين وبنتين.", "heirs": [{"key": "wife", "label": "الزوجة", "count": 1, "frac": [1, 8], "kind": "فرضًا", "zero": false}, {"key": "father", "label": "الأب", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"key": "daughter", "label": "البنات", "count": 2, "frac": [2, 3], "kind": "فرضًا", "zero": false}], "why": "للزوجة الثمن، وللأبوين السدسان، وللبنتين الثلثان، فأصلها أربعة وعشرون وتعول إلى سبعة وعشرين. سميت «المنبرية» لأن عليًا رضي الله عنه سئل عنها وهو على المنبر فقال: «صار ثمنها تسعًا».", "src": ["ikhtiyar", "mughni_awl"], "asl": 24, "final": 27, "awl": true, "radd": false, "notes": [], "excluded": []}, {"id": "p36", "tag": "الرد", "title": "أم وبنت", "intro": "توفي رجل عن أم وبنت.", "heirs": [{"key": "mother", "label": "الأم", "count": 1, "frac": [1, 4], "kind": "فرضًا وردًّا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [3, 4], "kind": "فرضًا وردًّا", "zero": false}], "why": "للأم السدس وللبنت النصف، والباقي يُرد عليهما بنسبة فروضهما، فيصير المال بينهما على أربعة: للأم سهم وللبنت ثلاثة.", "src": ["hawy_radd"], "asl": 6, "final": 4, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p37", "tag": "الرد", "title": "أم وأخت شقيقة", "intro": "توفيت امرأة عن أم وأخت شقيقة.", "heirs": [{"key": "mother", "label": "الأم", "count": 1, "frac": [2, 5], "kind": "فرضًا وردًّا", "zero": false}, {"key": "full_sister", "label": "الأخت الشقيقة", "count": 1, "frac": [3, 5], "kind": "فرضًا وردًّا", "zero": false}], "why": "للأم الثلث وللأخت النصف، والباقي يُرد عليهما، فيصح المال من خمسة: للأم سهمان وللأخت ثلاثة.", "src": ["hawy_radd"], "asl": 6, "final": 5, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p38", "tag": "الرد", "title": "أم وبنتان", "intro": "توفي رجل عن أم وبنتين.", "heirs": [{"key": "mother", "label": "الأم", "count": 1, "frac": [1, 5], "kind": "فرضًا وردًّا", "zero": false}, {"key": "daughter", "label": "البنات", "count": 2, "frac": [4, 5], "kind": "فرضًا وردًّا", "zero": false}], "why": "للأم السدس وللبنتين الثلثان، والباقي يُرد عليهن، فتصح من خمسة: للأم سهم وللبنتين أربعة.", "src": ["hawy_radd"], "asl": 6, "final": 5, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p39", "tag": "الرد", "title": "زوجة وأخت لأم وأخت شقيقة", "intro": "توفيت امرأة عن زوجة وأخت لأم وأخت شقيقة.", "heirs": [{"key": "wife", "label": "الزوجة", "count": 1, "frac": [1, 4], "kind": "فرضًا وردًّا", "zero": false}, {"key": "full_sister", "label": "الأخت الشقيقة", "count": 1, "frac": [9, 16], "kind": "فرضًا وردًّا", "zero": false}, {"key": "maternal", "label": "الإخوة لأم", "count": 1, "frac": [3, 16], "kind": "فرضًا وردًّا", "zero": false}], "why": "للزوجة الربع، وللأخت لأم السدس، وللشقيقة النصف، ويبقى نصف سدس يُرد على الأختين دون الزوجة، فتصح من ستة عشر: للزوجة أربعة، وللأخت لأم ثلاثة، وللشقيقة تسعة.", "src": ["hawy_radd"], "asl": 12, "final": 16, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p40", "tag": "الرد", "title": "زوج وأم وبنت", "intro": "توفيت امرأة عن زوج وأم وبنت.", "heirs": [{"key": "husband", "label": "الزوج", "count": 1, "frac": [1, 4], "kind": "فرضًا وردًّا", "zero": false}, {"key": "mother", "label": "الأم", "count": 1, "frac": [3, 16], "kind": "فرضًا وردًّا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [9, 16], "kind": "فرضًا وردًّا", "zero": false}], "why": "للزوج الربع، وللأم السدس، وللبنت النصف، والباقي يُرد على الأم والبنت، فتصح من ستة عشر.", "src": ["hawy_radd"], "asl": 12, "final": 16, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p41", "tag": "الرد", "title": "زوجة وبنت", "intro": "توفي رجل عن زوجة وبنت.", "heirs": [{"key": "wife", "label": "الزوجة", "count": 1, "frac": [1, 8], "kind": "فرضًا وردًّا", "zero": false}, {"key": "daughter", "label": "البنت", "count": 1, "frac": [7, 8], "kind": "فرضًا وردًّا", "zero": false}], "why": "للزوجة الثمن، وللبنت النصف، والباقي يُرد على البنت وحدها لأن الزوجة لا يُرد عليها، فتصح من ثمانية: للزوجة سهم وللبنت سبعة.", "src": ["hawy_radd", "mughni_awl"], "asl": 8, "final": 8, "awl": false, "radd": true, "notes": [], "excluded": []}, {"id": "p42", "tag": "الجد", "title": "جد وثلاثة إخوة أشقاء", "intro": "توفي رجل عن جد وثلاثة إخوة أشقاء، ولا صاحب فرض معهم.", "manual": [["grandfather", 1, 3, "ثلث المال"], ["full_brother", 2, 3, "الباقي", 3]], "asl": 3, "final": 3, "why": "لا صاحب فرض معهم، فللجد الأكثر من ثلث المال أو مقاسمتهم. وثلث المال هنا أكثر من المقاسمة (لأن الإخوة أكثر من مثليه)، فيأخذ الثلث والباقي للإخوة.", "src": ["islamqa_jadd", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [1, 3], "kind": "ثلث المال", "zero": false}, {"label": "الإخوة الأشقاء", "count": 3, "frac": [2, 3], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p43", "tag": "الجد", "title": "جد وأخ شقيق", "intro": "توفي رجل عن جد وأخ شقيق.", "manual": [["grandfather", 1, 2, "مقاسمة"], ["full_brother", 1, 2, "الباقي"]], "asl": 2, "final": 2, "why": "المقاسمة هنا أوفر للجد من الثلث، فيقاسم الأخ كأنه أخ مثله، ويقسم المال بينهما نصفين.", "src": ["islamqa_jadd", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [1, 2], "kind": "مقاسمة", "zero": false}, {"label": "الأخ الشقيق", "count": 1, "frac": [1, 2], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p44", "tag": "الجد", "title": "زوجة وجد وثلاثة إخوة", "intro": "توفيت امرأة عن زوجة وجد وثلاثة إخوة أشقاء.", "manual": [["wife", 1, 4, "فرضًا"], ["grandfather", 1, 4, "ثلث الباقي"], ["full_brother", 1, 2, "الباقي", 3]], "asl": 4, "final": 4, "why": "للزوجة الربع، والباقي ثلاثة أرباع. والأحظ للجد هنا ثلث الباقي (ربع المال)، والباقي للإخوة.", "src": ["islamqa_jadd"], "heirs": [{"label": "الزوجة", "count": 1, "frac": [1, 4], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [1, 4], "kind": "ثلث الباقي", "zero": false}, {"label": "الإخوة الأشقاء", "count": 3, "frac": [1, 2], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p45", "tag": "الجد", "title": "أم وجد وأخت شقيقة", "intro": "توفيت امرأة عن أم وجد وأخت شقيقة.", "manual": [["mother", 1, 3, "فرضًا"], ["grandfather", 4, 9, "مقاسمة"], ["full_sister", 2, 9, "الباقي"]], "asl": 9, "final": 9, "why": "للأم الثلث، والباقي (ثلثان) يقاسمه الجد الأخت: للجد سهمان وللأخت سهم، للذكر مثل حظ الأنثيين. فالمقاسمة أحظ للجد من ثلث الباقي.", "src": ["islamqa_jadd"], "heirs": [{"label": "الأم", "count": 1, "frac": [1, 3], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [4, 9], "kind": "مقاسمة", "zero": false}, {"label": "الأخت الشقيقة", "count": 1, "frac": [2, 9], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p46", "tag": "الجد", "title": "بنتان وجد وأخ شقيق", "intro": "توفيت امرأة عن بنتين وجد وأخ شقيق.", "manual": [["daughter", 4, 6, "فرضًا", 2], ["grandfather", 1, 6, "السدس"], ["full_brother", 1, 6, "الباقي"]], "asl": 6, "final": 6, "why": "للبنتين الثلثان، ويبقى السدس. ويستوي للجد هنا السدس والمقاسمة، فيأخذ السدس والباقي للأخ. وقد نصت المادة ٢١ من قانون المواريث المصري على أن الجد مع البنت أو بنت الابن يستحق السدس فرضًا والباقي تعصيبًا.", "src": ["islamqa_jadd", "law77"], "heirs": [{"label": "البنات", "count": 2, "frac": [4, 6], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [1, 6], "kind": "السدس", "zero": false}, {"label": "الأخ الشقيق", "count": 1, "frac": [1, 6], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p47", "tag": "الجد", "title": "المسألة الأكدرية", "intro": "توفيت امرأة عن زوج وأم وجد وأخت شقيقة.", "manual": [["husband", 9, 27, "فرضًا"], ["mother", 6, 27, "فرضًا"], ["grandfather", 8, 27, "فرضًا وتعصيبًا"], ["full_sister", 4, 27, "فرضًا وتعصيبًا"]], "asl": 6, "final": 27, "why": "للزوج النصف، وللأم الثلث، وللجد السدس، فاستغرقت الفروض التركة وسقطت الأخت. لكنهم استثنوا هذه الصورة: تُعطى الأخت النصف فتعول المسألة إلى تسعة، ثم يُجمع نصيب الجد والأخت فيقتسمانه للذكر مثل حظ الأنثيين: للجد ثمانية وللأخت أربعة. سميت «الأكدرية» لأنها كدرت على زيد بن ثابت أصله.", "src": ["rawdah_jadd", "islamqa_jadd"], "awlNote": "عالت من ٦ إلى ٩، ثم جُمع نصيب الجد والأخت وقُسم بينهما أثلاثًا، فصحت من ٢٧", "heirs": [{"label": "الزوج", "count": 1, "frac": [9, 27], "kind": "فرضًا", "zero": false}, {"label": "الأم", "count": 1, "frac": [6, 27], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [8, 27], "kind": "فرضًا وتعصيبًا", "zero": false}, {"label": "الأخت الشقيقة", "count": 1, "frac": [4, 27], "kind": "فرضًا وتعصيبًا", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p48", "tag": "الجد", "title": "مسألة المُعادة", "intro": "توفي رجل عن جد وأخ شقيق وأخ لأب.", "manual": [["grandfather", 1, 3, "مقاسمة"], ["full_brother", 2, 3, "الباقي"], ["paternal_brother", 0, 1, "محجوب"]], "asl": 3, "final": 3, "why": "الأخ لأب محجوب بالأخ الشقيق. لكنهم «أعادوا» الأخ لأب أخًا شقيقًا في المقاسمة مع الجد، فصار الجد مع أخوين: له الثلث، والباقي للأخ الشقيق. ولا تكون المُعادة إلا إذا كان الأحظ للجد هو المقاسمة.", "src": ["islamqa_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [1, 3], "kind": "مقاسمة", "zero": false}, {"label": "الأخ الشقيق", "count": 1, "frac": [2, 3], "kind": "الباقي", "zero": false}, {"label": "الأخ لأب", "count": 1, "frac": [0, 1], "kind": "محجوب", "zero": true}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p49", "tag": "الجد", "title": "جد وبنت", "intro": "توفي رجل عن جد وبنت.", "manual": [["daughter", 3, 6, "فرضًا"], ["grandfather", 3, 6, "فرضًا وتعصيبًا"]], "asl": 6, "final": 6, "why": "للبنت النصف، وللجد السدس فرضًا والباقي تعصيبًا. وهذا نص المادة ٢١ من قانون المواريث المصري: إذا اجتمع الجد مع البنت أو بنت الابن استحق السدس فرضًا والباقي بطريق التعصيب.", "src": ["book", "law77", "rawdah"], "heirs": [{"label": "البنت", "count": 1, "frac": [3, 6], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [3, 6], "kind": "فرضًا وتعصيبًا", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p50", "tag": "الجد", "title": "بنت وزوجة وجد وأخ شقيق", "intro": "توفي رجل عن بنت وزوجة وجد وأخ شقيق.", "manual": [["daughter", 12, 24, "فرضًا"], ["wife", 3, 24, "فرضًا"], ["grandfather", 6, 24, "مقاسمة"], ["full_brother", 3, 24, "الباقي"]], "asl": 24, "final": 24, "why": "للبنت النصف، وللزوجة الثمن، والباقي ثلاثة أثمان يقسمه الجد مع الأخ الشقيق: للجد سهمان وللأخ سهم. والمقاسمة هنا أحظ للجد من ثلث الباقي (١/٨) ومن سدس المال (٤/٢٤)، لأن الفرض نصف أو أقل.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "البنت", "count": 1, "frac": [12, 24], "kind": "فرضًا", "zero": false}, {"label": "الزوجة", "count": 1, "frac": [3, 24], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [6, 24], "kind": "مقاسمة", "zero": false}, {"label": "الأخ الشقيق", "count": 1, "frac": [3, 24], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p51", "tag": "الجد", "title": "بنت ابن وزوجة وجد وأربع أخوات شقيقات", "intro": "توفي رجل عن بنت ابن وزوجة وجد وأربع أخوات شقيقات.", "manual": [["granddaughter", 48, 96, "فرضًا"], ["wife", 12, 96, "فرضًا"], ["grandfather", 16, 96, "السدس"], ["full_sister", 20, 96, "الباقي", 4]], "asl": 96, "final": 96, "why": "لبنت الابن النصف، وللزوجة الثمن، ويأخذ الجد السدس فرضًا؛ لأنه أحظ له من المقاسمة ومن ثلث الباقي، والباقي للأخوات الشقيقات يوزع بينهن بالسوية.", "src": ["book"], "heirs": [{"label": "بنت الابن", "count": 1, "frac": [48, 96], "kind": "فرضًا", "zero": false}, {"label": "الزوجة", "count": 1, "frac": [12, 96], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [16, 96], "kind": "السدس", "zero": false}, {"label": "الأخوات الشقيقات", "count": 4, "frac": [20, 96], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p52", "tag": "الجد", "title": "بنتان وزوج وأم وجد وإخوة أشقاء", "intro": "توفيت امرأة عن بنتين وزوج وأم وجد وإخوة أشقاء.", "manual": [["daughter", 8, 15, "فرضًا", 2], ["husband", 3, 15, "فرضًا"], ["mother", 2, 15, "فرضًا"], ["grandfather", 2, 15, "السدس"]], "asl": 12, "final": 15, "why": "للبنتين الثلثان، وللزوج الربع لوجود الفرع، وللأم السدس، فاستغرقت الفروض التركة ولم يبق للجد شيء، فيُفرض له السدس وتَعول المسألة من ١٢ إلى ١٥، ويسقط الإخوة الأشقاء.", "src": ["book", "rawdah_jadd"], "awlNote": "أصلها ١٢ وعالت إلى ١٥ بفرض السدس للجد", "heirs": [{"label": "البنات", "count": 2, "frac": [8, 15], "kind": "فرضًا", "zero": false}, {"label": "الزوج", "count": 1, "frac": [3, 15], "kind": "فرضًا", "zero": false}, {"label": "الأم", "count": 1, "frac": [2, 15], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [2, 15], "kind": "السدس", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p53", "tag": "الجد", "title": "جد وأخوان — يستوي الثلث والمقاسمة", "intro": "توفي رجل عن جد وأخوين شقيقين.", "manual": [["grandfather", 1, 3, "ثلث أو مقاسمة"], ["full_brother", 2, 3, "الباقي", 2]], "asl": 3, "final": 3, "why": "الإخوة مثلان للجد، فالمقاسمة والثلث سواء: يأخذ الجد الثلث، والباقي للأخوين.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [1, 3], "kind": "ثلث أو مقاسمة", "zero": false}, {"label": "الإخوة الأشقاء", "count": 2, "frac": [2, 3], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p54", "tag": "الجد", "title": "جد وأربع أخوات — يستويان", "intro": "توفيت امرأة عن جد وأربع أخوات شقيقات.", "manual": [["grandfather", 2, 6, "ثلث أو مقاسمة"], ["full_sister", 4, 6, "الباقي", 4]], "asl": 6, "final": 6, "why": "المقاسمة هنا ستة أسهم: للجد سهمان ولكل أخت سهم، فيصيب الجد الثلث، وهو مساوٍ للثلث فيستويان.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [2, 6], "kind": "ثلث أو مقاسمة", "zero": false}, {"label": "الأخوات الشقيقات", "count": 4, "frac": [4, 6], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p55", "tag": "الجد", "title": "جد وأخ وأختان — يستويان", "intro": "توفي رجل عن جد وأخ شقيق وأختين شقيقتين.", "manual": [["grandfather", 2, 6, "ثلث أو مقاسمة"], ["full_brother", 2, 6, "الباقي"], ["full_sister", 2, 6, "الباقي", 2]], "asl": 6, "final": 6, "why": "المقاسمة ستة أسهم: للجد سهمان، وللأخ سهمان، ولكل أخت سهم، فيصيب الجد الثلث فيستويان.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [2, 6], "kind": "ثلث أو مقاسمة", "zero": false}, {"label": "الأخ الشقيق", "count": 1, "frac": [2, 6], "kind": "الباقي", "zero": false}, {"label": "الأخوات الشقيقات", "count": 2, "frac": [2, 6], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p56", "tag": "الجد", "title": "جد وأخت شقيقة — المقاسمة أفضل", "intro": "توفيت امرأة عن جد وأخت شقيقة.", "manual": [["grandfather", 2, 3, "مقاسمة"], ["full_sister", 1, 3, "الباقي"]], "asl": 3, "final": 3, "why": "المقاسمة هنا للجد سهمان وللأخت سهم، وهي أوفر له من الثلث.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [2, 3], "kind": "مقاسمة", "zero": false}, {"label": "الأخت الشقيقة", "count": 1, "frac": [1, 3], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p57", "tag": "الجد", "title": "جد وأخ وأخت — المقاسمة أفضل", "intro": "توفي رجل عن جد وأخ شقيق وأخت شقيقة.", "manual": [["grandfather", 2, 5, "مقاسمة"], ["full_brother", 2, 5, "الباقي"], ["full_sister", 1, 5, "الباقي"]], "asl": 5, "final": 5, "why": "المقاسمة خمسة أسهم: للجد سهمان، وللأخ سهمان، وللأخت سهم. وهي أوفر للجد من الثلث.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [2, 5], "kind": "مقاسمة", "zero": false}, {"label": "الأخ الشقيق", "count": 1, "frac": [2, 5], "kind": "الباقي", "zero": false}, {"label": "الأخت الشقيقة", "count": 1, "frac": [1, 5], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p58", "tag": "الجد", "title": "جد وأختان شقيقتان — المقاسمة أفضل", "intro": "توفيت امرأة عن جد وأختين شقيقتين.", "manual": [["grandfather", 2, 4, "مقاسمة"], ["full_sister", 2, 4, "الباقي", 2]], "asl": 4, "final": 4, "why": "المقاسمة أربعة أسهم: للجد سهمان ولكل أخت سهم، فيصيب الجد النصف، وهو أوفر من الثلث.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [2, 4], "kind": "مقاسمة", "zero": false}, {"label": "الأخوات الشقيقات", "count": 2, "frac": [2, 4], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p59", "tag": "الجد", "title": "جد وثلاث أخوات — المقاسمة أفضل", "intro": "توفيت امرأة عن جد وثلاث أخوات شقيقات.", "manual": [["grandfather", 2, 5, "مقاسمة"], ["full_sister", 3, 5, "الباقي", 3]], "asl": 5, "final": 5, "why": "المقاسمة خمسة أسهم: للجد سهمان ولكل أخت سهم، فيصيب الجد خمسين بالمئة، وهو أوفر من الثلث.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [2, 5], "kind": "مقاسمة", "zero": false}, {"label": "الأخوات الشقيقات", "count": 3, "frac": [3, 5], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p60", "tag": "الجد", "title": "جد وخمس أخوات — الثلث أفضل", "intro": "توفيت امرأة عن جد وخمس أخوات شقيقات.", "manual": [["grandfather", 5, 15, "ثلث المال"], ["full_sister", 10, 15, "الباقي", 5]], "asl": 15, "final": 15, "why": "الإخوة هنا أكثر من مثلي الجد، فالمقاسمة أقل من الثلث، فيأخذ الجد ثلث المال والباقي للأخوات.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "الجد (أبو الأب)", "count": 1, "frac": [5, 15], "kind": "ثلث المال", "zero": false}, {"label": "الأخوات الشقيقات", "count": 5, "frac": [10, 15], "kind": "الباقي", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p61", "tag": "الجد", "title": "بنتان وأم وجد وإخوة أشقاء", "intro": "توفي رجل عن بنتين وأم وجد وإخوة أشقاء.", "manual": [["daughter", 4, 6, "فرضًا", 2], ["mother", 1, 6, "فرضًا"], ["grandfather", 1, 6, "السدس"]], "asl": 6, "final": 6, "why": "للبنتين الثلثان، وللأم السدس، ويبقى السدس للجد فيأخذه ولا يشاركه فيه أحد، والإخوة الأشقاء لا شيء لهم لأنهم عصبة ولم يبق بعد الفروض شيء.", "src": ["book", "rawdah_jadd"], "heirs": [{"label": "البنات", "count": 2, "frac": [4, 6], "kind": "فرضًا", "zero": false}, {"label": "الأم", "count": 1, "frac": [1, 6], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [1, 6], "kind": "السدس", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}, {"id": "p62", "tag": "الجد", "title": "زوج وبنتان وجد وإخوة — عول ١٢ إلى ١٣", "intro": "توفيت امرأة عن زوج وبنتين وجد وإخوة أشقاء.", "manual": [["husband", 3, 13, "فرضًا"], ["daughter", 8, 13, "فرضًا", 2], ["grandfather", 2, 13, "السدس"]], "asl": 12, "final": 13, "why": "للزوج الربع لوجود الفرع، وللبنتين الثلثان، فيبقى واحد من اثني عشر وهو أقل من السدس، فيُفرض للجد السدس وتعول المسألة من ١٢ إلى ١٣، ولا شيء للإخوة.", "src": ["book", "law77"], "awlNote": "أصلها ١٢ وعالت إلى ١٣ بفرض السدس للجد", "heirs": [{"label": "الزوج", "count": 1, "frac": [3, 13], "kind": "فرضًا", "zero": false}, {"label": "البنات", "count": 2, "frac": [8, 13], "kind": "فرضًا", "zero": false}, {"label": "الجد (أبو الأب)", "count": 1, "frac": [2, 13], "kind": "السدس", "zero": false}], "awl": false, "radd": false, "notes": [], "excluded": []}],chapters:[{"id": "bab1", "num": "١", "title": "ليه نتعلّم الفرائض؟"}, {"id": "bab2", "num": "٢", "title": "أسباب الإرث وموانعه"}, {"id": "bab3", "num": "٣", "title": "أصحاب الفروض والأنصبة"}, {"id": "bab4", "num": "٤", "title": "العصبة: مين ياخد الباقي؟"}, {"id": "bab5", "num": "٥", "title": "الحجب: مين يسقط مين؟"}, {"id": "bab6", "num": "٦", "title": "حالات الزوج والزوجة"}, {"id": "bab7", "num": "٧", "title": "حالات الأب والأم والجدات"}, {"id": "bab8", "num": "٨", "title": "البنات وبنات الابن"}, {"id": "bab9", "num": "٩", "title": "الإخوة والأخوات"}, {"id": "bab10", "num": "١٠", "title": "الجد مع الإخوة"}, {"id": "bab11", "num": "١١", "title": "العول: لما الأنصبة تزيد على التركة"}, {"id": "bab12", "num": "١٢", "title": "الرد: لما المال يفضل عن الأنصبة"}, {"id": "bab13", "num": "١٣", "title": "من الورقة للواقع: خطوات وقانون"}]};</script>
+<script>/* واجهة الموقع: التنقّل، البحث، عرض المسائل بالحركة، والحاسبة */
+(function(){
+  const D = window.MIRATH || {problems:[], chapters:[]};
+  const $ = (s,r)=> (r||document).querySelector(s);
+  const $$ = (s,r)=> Array.from((r||document).querySelectorAll(s));
+  const fmtFrac = f => f[0]===0 ? '٠' : (f[1]===1 ? ar(f[0]) : ar(f[0])+'/'+ar(f[1]));
+  const AR='٠١٢٣٤٥٦٧٨٩';
+  const ar = n => String(n).replace(/\d/g,d=>AR[+d]);
+  const pct = f => Math.round(f[0]/f[1]*1000)/10;
+
+  /* ---------- التنقّل ---------- */
+  const aside=$('#sidebar'), scrim=$('#scrim');
+  const closeNav=()=>{aside.classList.remove('open'); scrim.classList.remove('on');};
+  const mbtn=$('#menuBtn');
+  if(mbtn) mbtn.addEventListener('click',()=>{aside.classList.toggle('open'); scrim.classList.toggle('on');});
+  if(scrim) scrim.addEventListener('click',closeNav);
+  $$('#sidebar nav a').forEach(a=>a.addEventListener('click',()=>{ if(window.innerWidth<980) closeNav(); }));
+
+  const secs=$$('section[id], div[id^="bab"], section.chapter');
+  if('IntersectionObserver' in window){
+    const obs=new IntersectionObserver(es=>{
+      es.forEach(e=>{ if(e.isIntersecting){
+        $$('#sidebar nav a').forEach(a=>a.classList.toggle('active', a.getAttribute('href')==='#'+e.target.id));
+      }});
+    },{rootMargin:'-20% 0px -70% 0px'});
+    $$('main [id]').forEach(s=>obs.observe(s));
+  }
+
+  /* ---------- البحث ---------- */
+  const q=$('#q'), res=$('#results');
+  const idx=[];
+  D.chapters.forEach(c=>idx.push({t:c.title,k:'باب '+c.num,u:'#'+c.id,type:'باب'}));
+  D.problems.forEach(p=>idx.push({t:p.title,k:p.tag,u:'#'+p.id,type:'مسألة',s:p.intro}));
+  function search(v){
+    v=v.trim();
+    if(v.length<2){res.classList.remove('on'); res.innerHTML=''; return;}
+    const hits=idx.filter(i=>(i.t+' '+(i.s||'')+' '+i.k).indexOf(v)>-1).slice(0,12);
+    res.innerHTML = hits.length? hits.map(h=>`<a href="${h.u}"><span class="rt">${h.type} · ${h.k}</span>${h.t}</a>`).join('')
+      : '<a>مفيش نتيجة… جرّبي كلمة تانية</a>';
+    res.classList.add('on');
+    $$('#results a',res).forEach(a=>a.addEventListener('click',()=>{res.classList.remove('on'); q.value='';}));
+  }
+  if(q){ q.addEventListener('input',e=>search(e.target.value)); q.addEventListener('blur',()=>setTimeout(()=>res.classList.remove('on'),180)); }
+
+  /* ---------- محرّك العرض المتحرك ---------- */
+  function makeSolver(host, data){
+    let steps=[], i=-1, timer=null, built=false;
+    const stage=document.createElement('div'); stage.className='stage';
+    const dec=document.createElement('div'); dec.className='deceased';
+    dec.innerHTML='<small>المتوفّى</small>المورِّث';
+    const heirs=document.createElement('div'); heirs.className='heirs';
+    const sum=document.createElement('div'); sum.className='stage-sum';
+    stage.append(dec,heirs,sum);
+
+    const ctr=document.createElement('div'); ctr.className='controls';
+    const bPlay=document.createElement('button'); bPlay.className='btn'; bPlay.textContent='شغّل الحل';
+    const bNext=document.createElement('button'); bNext.className='btn ghost'; bNext.textContent='خطوة خطوة';
+    bNext.style.color='#0d4234'; bNext.style.borderColor='#0d4234';
+    const bReset=document.createElement('button'); bReset.className='btn ghost'; bReset.textContent='إعادة';
+    bReset.style.color='#0d4234'; bReset.style.borderColor='#0d4234';
+    const ind=document.createElement('span'); ind.className='step-ind';
+    ctr.append(bPlay,bNext,bReset,ind);
+    host.append(stage,ctr);
+
+    function build(){
+      built=true;
+      heirs.innerHTML='';
+      data.heirs.forEach((h,ix)=>{
+        const c=document.createElement('div'); c.className='hchip'+(h.zero?' zero':''); c.dataset.i=ix;
+        c.innerHTML=`<div class="nm">${h.label}</div>${h.count>1?`<div class="cnt">× ${ar(h.count)}</div>`:''}
+          <div class="bdg">${fmtFrac(h.frac)}</div>
+          <div class="bar"><i></i></div>
+          <div class="amt"></div>`;
+        heirs.appendChild(c);
+      });
+      steps=[];
+      data.heirs.forEach((h,ix)=>{ steps.push({lab:'ظهور الوارث', run:()=>{
+        heirs.children[ix].classList.add('in');
+        sum.innerHTML=`<span class="pill ghost">${h.label}${h.count>1?' ×'+ar(h.count):''}</span>`;
+      }}); });
+      steps.push({lab:'الأنصبة', run:()=>{
+        $$('.hchip .bdg',heirs).forEach((b,k)=>{ setTimeout(()=>b.classList.add('on'),k*90); });
+        sum.innerHTML=`<span class="pill">الفروض والأنصبة</span>`;
+      }});
+      steps.push({lab:'أصل المسألة', run:()=>{
+        sum.innerHTML=`<span class="pill">أصل المسألة: ${ar(data.asl)}</span>`;
+      }});
+      steps.push({lab:'العول والرد', run:()=>{
+        let h='';
+        if(data.awl) h=`<span class="pill gold">${data.awlNote||('عالت إلى '+ar(data.final))}</span>`;
+        else if(data.radd) h=`<span class="pill gold">رُدّ الباقي على أصحاب الفروض</span>`;
+        else h=`<span class="pill ghost">المسألة عادلة: لا عول ولا رد</span>`;
+        sum.innerHTML=h;
+      }});
+      steps.push({lab:'التقسيم النهائي', run:()=>{
+        $$('.hchip',heirs).forEach((c,k)=>{
+          const h=data.heirs[k]; const p=Math.max(0,Math.min(100,pct(h.frac)));
+          c.querySelector('.bar i').style.width=p+'%';
+          let txt = h.amount!=null ? `${ar(h.amount)} من ${ar(data.final)}` : fmtFrac(h.frac);
+          if(data.estate) txt += ` · ${money(h.frac[0]/h.frac[1]*data.estate)}`;
+          c.querySelector('.amt').textContent = p+'٪ · '+txt;
+        });
+        sum.innerHTML=`<span class="pill">تمّ التقسيم على ${ar(data.heirs.length)} وارث</span>`;
+      }});
+      ind.textContent='';
+    }
+    function reset(){
+      clearInterval(timer); timer=null; i=-1;
+      if(!built) build(); else {
+        $$('.hchip',heirs).forEach(c=>{c.classList.remove('in'); c.querySelector('.bdg').classList.remove('on'); c.querySelector('.bar i').style.width='0'; c.querySelector('.amt').textContent='';});
+      }
+      sum.innerHTML=''; ind.textContent='اضغطي «شغّل الحل» أو «خطوة خطوة»';
+    }
+    function next(){
+      if(!built) build();
+      if(i>=steps.length-1) return;
+      i++; steps[i].run();
+      ind.textContent=`خطوة ${ar(i+1)} من ${ar(steps.length)} — ${steps[i].lab}`;
+    }
+    function play(){
+      reset();
+      timer=setInterval(()=>{ if(i>=steps.length-1){clearInterval(timer); timer=null; return;} next(); }, 850);
+      next();
+    }
+    bPlay.addEventListener('click',play);
+    bNext.addEventListener('click',()=>{clearInterval(timer); timer=null; next();});
+    bReset.addEventListener('click',reset);
+    reset();
+    return {play:play, next:next, reset:reset};
+  }
+  const money = n => {
+    const v=Math.round(n*100)/100;
+    return ar(v.toLocaleString('en-US',{maximumFractionDigits:2}))+' ج.م';
+  };
+
+  $$('.prob[data-anim]').forEach(host=>{
+    const id=host.dataset.anim;
+    const p=D.problems.find(x=>x.id===id);
+    if(!p) return;
+    const box=document.createElement('div');
+    host.querySelector('.anim-slot').appendChild(box);
+    makeSolver(box,p);
+  });
+
+  window.MirathUI={makeSolver:makeSolver, money:money, ar:ar, fmtFrac:fmtFrac, pct:pct};
+})();
+</script>
+<script>/* حاسبة الميراث */
+(function(){
+  const E=window.MirathEngine, U=window.MirathUI;
+  if(!E||!U) return;
+  const ar=U.ar, money=U.money;
+  const FIELDS=[
+    ['husband','الزوج'],['wife','الزوجات'],['father','الأب'],['mother','الأم'],
+    ['grandfather','الجد (أبو الأب)'],['gm_maternal','الجدة (أم الأم)'],['gm_paternal','الجدة (أم الأب)'],
+    ['son','الابن'],['grandson','ابن الابن'],['daughter','البنت'],['granddaughter','بنت الابن'],
+    ['full_brother','الأخ الشقيق'],['full_sister','الأخت الشقيقة'],
+    ['paternal_brother','الأخ لأب'],['paternal_sister','الأخت لأب'],
+    ['maternal_brother','الأخ لأم'],['maternal_sister','الأخت لأم']
+  ];
+  const form=document.getElementById('calcForm');
+  const out=document.getElementById('calcOut');
+  if(!form||!out) return;
+
+  form.innerHTML = FIELDS.map(([k,l])=>`
+    <div class="field"><label for="c_${k}">${l}</label>
+      <input id="c_${k}" name="${k}" type="number" min="0" max="4" step="1" value="0" inputmode="numeric"></div>
+  `).join('') + `
+    <div class="field" style="grid-column:1/-1"><label for="estate">قيمة التركة (جنيه)</label>
+      <input id="estate" name="estate" type="number" min="0" step="1000" placeholder="مثال: 120000" style="width:130px"></div>`;
+
+  const examples={
+    a:{husband:1,mother:1,full_brother:1},
+    b:{wife:1,daughter:2,father:1},
+    c:{husband:1,mother:1,daughter:2,father:1},
+    d:{wife:1,daughter:2,mother:1,father:1},
+    e:{husband:1,mother:1,maternal_brother:2,full_sister:2}
+  };
+  document.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',()=>{
+    const ex=examples[b.dataset.example];
+    FIELDS.forEach(([k])=>{ document.getElementById('c_'+k).value = ex[k]||0; });
+  }));
+
+  function readForm(){
+    const c={}; FIELDS.forEach(([k])=>{ c[k]=Math.max(0,parseInt(document.getElementById('c_'+k).value||'0',10)||0); });
+    c.estate=Math.max(0,parseFloat(document.getElementById('estate').value||'0')||0);
+    return c;
+  }
+
+  function calc(){
+    const c=readForm();
+    const r=E.solve(c);
+    if(r.unsupported==='jadd'){
+      out.innerHTML=`<div class="warn"><b>الجد مع الإخوة له باب خاص.</b> الحاسبة الآلية لا تحسب هذه الحالة، لأن للجد فيها ثلاثة اختيارات (المقاسمة أو ثلث الباقي أو السدس) بحسب عدد الإخوة ووجود أصحاب الفروض، مع تفصيلات المادة ٢٢ من القانون المصري. راجعي الباب العاشر، وفيه واحد وعشرون مسألة محلولة بالحركة.</div>`;
+      return;
+    }
+    if(!r.items.length){ out.innerHTML=`<div class="warn">اختاري وارثًا واحدًا على الأقل.</div>`; return; }
+    const estate=c.estate;
+    const data={
+      asl:r.asl, final:r.final, awl:r.awl, radd:r.radd, estate:estate,
+      heirs:r.items.map(it=>({label:it.label, count:it.count, frac:it.frac, kind:it.kind, zero:it.zero,
+        amount: Math.round(it.frac[0]*r.final/it.frac[1])}))
+    };
+    const rows=r.items.filter(i=>!i.zero).map(it=>{
+      const shares=Math.round(it.frac[0]*r.final/it.frac[1]);
+      const amount = estate? money(it.frac[0]/it.frac[1]*estate) : '—';
+      return `<tr><td><b>${it.label}</b>${it.count>1?' × '+ar(it.count):''}</td><td>${U.fmtFrac(it.frac)}</td>
+        <td>${U.pct(it.frac)}٪</td><td>${ar(shares)} من ${ar(r.final)}</td><td>${amount}</td><td>${it.kind}</td></tr>`;
+    }).join('');
+    const exc=r.excluded.length? `<div class="note" style="margin-top:12px"><b>الحجب:</b><ul style="margin:6px 0 0">${r.excluded.map(e=>`<li>${e[0]}: ${e[1]}</li>`).join('')}</ul></div>`:'';
+    const state = r.awl? `عالت المسألة من ${ar(r.asl)} إلى ${ar(r.final)}` : (r.radd? `أصلها ${ar(r.asl)}، وصحّت من ${ar(r.final)} بعد الرد` : `أصل المسألة ${ar(r.asl)}، وتصحّ من ${ar(r.final)}`);
+    const notes=r.notes.map(n=>`<li>${n}</li>`).join('');
+    out.innerHTML=`
+      <div class="stage-sum" style="margin:14px 0">
+        <span class="pill">أصل المسألة: ${ar(r.asl)}</span>
+        <span class="pill ${r.awl||r.radd?'gold':'ghost'}">${state}</span>
+        ${estate?`<span class="pill ghost">التركة: ${money(estate)}</span>`:''}
+      </div>
+      <div class="tblwrap"><table><thead><tr><th>الوارث</th><th>النصيب</th><th>النسبة</th><th>الأسهم</th><th>المبلغ</th><th>طريق الاستحقاق</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+      ${notes?`<div class="note"><b>ملاحظات:</b><ul style="margin:6px 0 0">${notes}</ul></div>`:''}
+      ${exc}
+      <h3 style="font-family:Amiri,serif;margin:22px 0 4px">نفس المسألة بالحركة</h3>
+      <div class="anim-slot" id="calcAnim"></div>
+      <div class="calc-note" style="margin-top:14px">الحساب آلي على قواعد الجمهور المشروحة في أبواب الموقع، ولا يشمل الجد مع الإخوة ولا الوصية الواجبة ولا التطبيقات الخاصة بكل قانون. النتيجة تعليمية، والتطبيق النهائي للمحكمة والمفتي.</div>`;
+    const slot=document.getElementById('calcAnim');
+    if(slot) U.makeSolver(slot,data);
+    out.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  const btn=document.getElementById('calcBtn');
+  if(btn) btn.addEventListener('click',calc);
+  const rst=document.getElementById('calcReset');
+  if(rst) rst.addEventListener('click',()=>{ FIELDS.forEach(([k])=>document.getElementById('c_'+k).value=0);
+    document.getElementById('estate').value=''; out.innerHTML=''; });
+})();
+</script>
+<script>
+(function(){
+  var chips=document.getElementById('chips'), items=document.querySelectorAll('.libitem');
+  if(!chips) return;
+  chips.addEventListener('click',function(e){
+    var b=e.target.closest('[data-tag]'); if(!b) return;
+    var t=b.dataset.tag;
+    Array.prototype.forEach.call(chips.querySelectorAll('[data-tag]'),function(x){
+      x.style.background = x===b? '#0d4234':''; x.style.color = x===b? '#f4eeda':'#0d4234';
+    });
+    Array.prototype.forEach.call(items,function(it){ it.style.display = (t==='الكل'||it.dataset.tag===t)?'':'none'; });
+  });
+})();
+</script>
+</body>
+                                                                                                                                                                                                       </html>
